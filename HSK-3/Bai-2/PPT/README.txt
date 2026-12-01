@@ -1,0 +1,1 @@
+Mở index.html bằng Chrome/Edge. Giữ tất cả file ảnh cùng thư mục. Phát âm sử dụng giọng tiếng Trung của trình duyệt, không phải bản MP3 gốc. Một số phần luyện tập mở được thiết kế để học sinh tự trả lời. Hãy đối chiếu bản sách nếu cần chấm theo đáp án chính thức.
