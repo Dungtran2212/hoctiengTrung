@@ -1,0 +1,1 @@
+window.FIREBASE_CONFIG = {apiKey:"AIzaSyCXkPAS1gXh022b4RQRlBXI7RoXCb1Des0",authDomain:"hoctiengtrung-5d1bf.firebaseapp.com",projectId:"hoctiengtrung-5d1bf",storageBucket:"hoctiengtrung-5d1bf.firebasestorage.app",messagingSenderId:"719403315133",appId:"1:719403315133:web:4058460e7ecf8aa3fc6cd4"};

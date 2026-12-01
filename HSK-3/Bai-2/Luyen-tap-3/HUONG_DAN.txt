@@ -1,0 +1,1 @@
+Đưa cả thư mục lên HTTPS. Dùng Firebase Rules đã thiết lập và Anonymous Authentication. FormSubmit cần xác nhận email lần đầu. Bảng xếp hạng 25 câu tự chấm; 26 câu mở giáo viên chấm. Mỗi UID nộp một lần. Không chống gian lận phía trình duyệt.
