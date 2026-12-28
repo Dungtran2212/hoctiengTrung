@@ -1,4 +1,4 @@
-<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>中文学习 · HSK 3.0 & Giao tiếp</title><style>
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>中文学习 · Chương trình tiếng Trung</title><style>
         @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Noto+Sans+SC:wght@400;600;700&display=swap');
 
         :root {
@@ -563,14 +563,104 @@
         }
     
 .nav{display:flex;gap:10px;flex-wrap:wrap;margin:25px 0}.nav button{padding:12px 20px;border:1px solid #b79555;background:#fff9ed;color:#244d45;border-radius:6px;font-weight:700}.nav button.active{background:#356b60;color:white}.back{border:0;background:transparent;color:#356b60;font-weight:800;padding:12px 0}.course-card{cursor:pointer;text-align:left;width:100%;font:inherit}.course-card h2{font-size:29px}.course-card .sub{margin-bottom:10px}.course-card .meta{color:#73694e;font-size:14px}.lesson-card h2{font-size:27px}.lesson-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.lesson-links a{display:block;text-decoration:none;text-align:center;background:#f8f0df;color:#244d45;border:1px solid #c5b58e;padding:12px 5px;border-radius:5px;font-weight:700;font-size:13px}.lesson-links a:hover{background:#e2e9da}.lesson-links a.main-link{grid-column:1/-1;background:#356b60;color:white;border-color:#244d45}.lesson-links a.main-link:hover{background:#244d45}.crumb{color:#857552;font-size:14px}.empty{padding:25px}.hero h1{font-size:clamp(37px,6vw,76px)}.course-card:focus-visible,.back:focus-visible,.nav button:focus-visible{outline:3px solid #b79555;outline-offset:3px}
-</style></head><body><main><header class="hero"><div class="scene"><div class="sun"></div><div class="mountain"></div><div class="mountain two"></div><div class="seal">学而时习之</div></div><div class="ornament">書</div><small>中文学习 · CHƯƠNG TRÌNH TIẾNG TRUNG</small><h1 id="heroTitle">HSK <span>3.0</span> & Giao tiếp</h1><p id="heroDesc">十二 khóa học · 二百五十八 bài học · Học mỗi ngày</p></header><nav class="nav" aria-label="Chọn chương trình"><button type="button" data-tab="all" class="active">Tất cả</button><button type="button" data-tab="hsk">TỔNG HỢP HSK 3.0</button><button type="button" data-tab="gt">GIAO TIẾP</button></nav><div class="toolbar"><div><button id="back" class="back" type="button" hidden>← Trở về các khóa học</button><strong id="sectionTitle">课程目录 · Danh sách khóa học</strong><div class="crumb" id="crumb"></div></div><input id="search" placeholder="Tìm khóa học..." aria-label="Tìm kiếm"></div><section class="grid" id="grid"></section><p class="note">Các nút PPT và luyện tập dẫn tới file HTML trong thư mục tương ứng.</p></main><script>
-const courses=[...([15,15,18,20,30,20].map((count,i)=>({type:'hsk',level:i+1,count,name:'HSK '+(i+1)+' · 3.0'}))),...([15,15,20,20,30,40].map((count,i)=>({type:'gt',level:i+1,count,name:'GIAO TIẾP '+(i+1)})))];
+
+/* Five independent programs and the China exploration page. */
+.nav.nav-programs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr)) minmax(0,1.65fr);gap:10px;margin:25px 0 28px}
+.nav-programs button{min-height:53px;line-height:1.3;text-align:center;padding:12px 10px;transition:background .15s,border-color .15s;color:var(--deep)}
+.nav-programs button:hover:not(.active){background:#e6ebdb;border-color:#91aa93}
+.nav-programs button.active{background:var(--jade);color:white;border-color:var(--deep);box-shadow:0 2px 0 #244d45}
+@media(max-width:780px){.nav.nav-programs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:580px){.nav.nav-programs{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.nav-programs button{font-size:13px;padding:9px 5px;min-height:45px}}
+
+</style></head><body><main><header class="hero"><div class="scene"><div class="sun"></div><div class="mountain"></div><div class="mountain two"></div><div class="seal">学而时习之</div></div><div class="ornament">書</div><small>中文学习 · CHƯƠNG TRÌNH TIẾNG TRUNG</small><h1 id="heroTitle">HSK <span>3.0</span></h1><p id="heroDesc">6 khóa học · 118 bài học</p></header><nav class="nav nav-programs" aria-label="Chọn chương trình">
+  <button type="button" data-tab="hsk" class="active" aria-pressed="true">HSK 3.0</button>
+  <button type="button" data-tab="gt" aria-pressed="false">GIAO TIẾP</button>
+  <button type="button" data-tab="child" aria-pressed="false">TRẺ EM</button>
+  <button type="button" data-tab="primary" aria-pressed="false">CẤP 1</button>
+  <button type="button" data-tab="middle" aria-pressed="false">CẤP 2</button>
+  <button type="button" data-tab="explore" aria-pressed="false">KHÁM PHÁ TRUNG QUỐC</button>
+</nav><div class="toolbar"><div><button id="back" class="back" type="button" hidden>← Trở về các khóa học</button><strong id="sectionTitle">课程目录 · Danh sách khóa học</strong><div class="crumb" id="crumb"></div></div><input id="search" placeholder="Tìm khóa học..." aria-label="Tìm kiếm"></div><section class="grid" id="grid"></section><p class="note" id="programNote">Các nút PPT và luyện tập dẫn tới file HTML trong thư mục tương ứng.</p></main><script>
+const courses=[
+ ...[15,15,18,20,30,20].map((count,i)=>({type:'hsk',tab:'hsk',level:i+1,count,name:'HSK '+(i+1)+' · 3.0',root:'HSK 3.0/HSK-'+(i+1),practiceCount:5})),
+ ...[15,15,20,20,30,40].map((count,i)=>({type:'gt',tab:'gt',level:i+1,count,name:'GIAO TIẾP '+(i+1),root:'Giao-tiep/Giao-tiep-'+(i+1),practiceCount:3})),
+ {type:'child',tab:'child',count:20,name:'儿童',root:'Er-tong',practiceCount:3,direct:true},
+ ...[3,4,5].map(level=>({type:'primary',tab:'primary',level,count:10,name:'Lớp '+level+' · '+['三','四','五'][level-3]+'年级',root:'Xiao-xue-sheng-'+level,practiceCount:3})),
+ ...[6,7,8,9].map(level=>({type:'middle',tab:'middle',level,count:10,name:'Lớp '+level+' · '+['六','七','八','九'][level-6]+'年级',root:'Chu-zhong-xue-sheng-'+level,practiceCount:3}))
+];
 const chinese=['一','二','三','四','五','六','七','八','九','十','十一','十二','十三','十四','十五','十六','十七','十八','十九','二十','二十一','二十二','二十三','二十四','二十五','二十六','二十七','二十八','二十九','三十','三十一','三十二','三十三','三十四','三十五','三十六','三十七','三十八','三十九','四十'];
-let tab='all',selected=null;const grid=document.getElementById('grid'),search=document.getElementById('search');
-function path(c,n,item){const root=(c.type==='hsk'?'HSK-':'Giao-tiep-')+c.level;return root+'/Bai-'+n+'/'+item+'/index.html'}
+const programTitles={hsk:'HSK <span>3.0</span>',gt:'Giao tiếp',child:'Trẻ em <span>· 儿童</span>',primary:'Cấp 1 <span>· 小学生</span>',middle:'Cấp 2 <span>· 初中学生</span>',explore:'Khám phá <span>Trung Quốc</span>'};
+let tab='hsk',selected=null;
+const grid=document.getElementById('grid'),search=document.getElementById('search');
+function path(c,n,item){return c.root+'/Bai-'+n+'/'+item+'/index.html'}
 function make(tag,cls,text){const el=document.createElement(tag);if(cls)el.className=cls;if(text!==undefined)el.textContent=text;return el}
-function render(){grid.replaceChildren();const q=search.value.trim().toLocaleLowerCase('vi');document.getElementById('back').hidden=!selected;document.getElementById('sectionTitle').textContent=selected?'课程目录 · '+selected.count+' bài học':'课程目录 · Danh sách khóa học';document.getElementById('crumb').textContent=selected?selected.name:'';search.placeholder=selected?'Tìm bài học...':'Tìm khóa học...';document.getElementById('heroTitle').innerHTML=selected?(selected.type==='hsk'?'HSK '+selected.level+' <span>3.0</span>':'Giao tiếp <span>'+selected.level+'</span>'):'HSK <span>3.0</span> & Giao tiếp';document.getElementById('heroDesc').textContent=selected?selected.count+' bài học · '+(selected.type==='hsk'?'PPT · Luyện tập':'PPT · Luyện tập 1–3'):'12 khóa học · 258 bài học · Học mỗi ngày';
-if(!selected){for(const c of courses.filter(c=>(tab==='all'||c.type===tab)&&(!q||c.name.toLowerCase().includes(q)||(''+c.level).includes(q)))){const b=make('button','card course-card');b.type='button';b.append(make('div','num',c.type==='hsk'?'TỔNG HỢP · HSK 3.0':'GIAO TIẾP'),make('h2','',c.name),make('div','sub',c.count+' bài học'),make('div','meta',c.type==='hsk'?'PPT · Luyện tập 1–5':'Bài giảng PPT · Luyện tập 1–3'));b.onclick=()=>{selected=c;search.value='';render();window.scrollTo({top:0,behavior:'smooth'})};grid.append(b)}}else{for(let n=1;n<=selected.count;n++){if(q&&!('bài '+n+' lesson '+n+' 第'+chinese[n-1]+'课').includes(q))continue;const card=make('article','card lesson-card');card.append(make('div','num','LESSON '+String(n).padStart(2,'0')),make('h2','', 'Bài '+n),make('div','sub','第'+chinese[n-1]+'课'));const links=make('div','lesson-links');const items=selected.type==='gt'?[['PPT','PPT']]:[...(selected.level===1&&n<=8?[['Ngữ âm','Ngu-am']]:[]),['PPT','PPT']];items.push(...Array.from({length:selected.type==='gt'?3:5},(_,i)=>['Luyện tập '+(i+1),'Luyen-tap-'+(i+1)]));for(const [label,folder] of items){const a=make('a',label==='PPT'?'main-link':'',label);a.href=path(selected,n,folder);links.append(a)}card.append(links);grid.append(card)}}if(!grid.children.length)grid.append(make('p','empty','Không tìm thấy kết quả phù hợp.'))}
-document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{tab=b.dataset.tab;selected=null;search.value='';document.querySelectorAll('[data-tab]').forEach(x=>x.classList.toggle('active',x===b));render()});document.getElementById('back').onclick=()=>{selected=null;search.value='';render()};search.addEventListener('input',render);render();
-const hero=document.querySelector('.hero');if(window.matchMedia('(pointer:fine) and (prefers-reduced-motion:no-preference)').matches){hero.addEventListener('pointermove',e=>{const r=hero.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;hero.style.transform=`rotateY(${x*3}deg) rotateX(${-y*2}deg)`});hero.addEventListener('pointerleave',()=>hero.style.transform='')}
+function courseGroup(c){return c.type==='hsk'?'TỔNG HỢP · HSK 3.0':c.type==='gt'?'GIAO TIẾP':c.type==='child'?'儿童':c.type==='primary'?'CẤP 1 · 小学生':'CẤP 2 · 初中学生'}
+function titleFor(c){if(c.type==='hsk')return 'HSK '+c.level+' <span>3.0</span>';if(c.type==='gt')return 'Giao tiếp <span>'+c.level+'</span>';if(c.type==='child')return '儿童 <span>·</span> Trẻ em';return (c.type==='primary'?'Cấp 1':'Cấp 2')+' <span>· Lớp '+c.level+'</span>'}
+function render(){
+ grid.replaceChildren();
+ const current=courses.filter(c=>c.tab===tab);
+ const q=search.value.trim().toLocaleLowerCase('vi');
+ const school=tab==='primary'||tab==='middle';
+ const note=document.getElementById('programNote');
+ note.textContent=tab==='explore'?'':'Các nút PPT và luyện tập dẫn tới file HTML trong thư mục tương ứng.';
+ note.hidden=tab==='explore';
+ if(tab==='explore'){
+  document.getElementById('back').hidden=true;
+  document.getElementById('sectionTitle').textContent='专题 · Chuyên đề';
+  document.getElementById('crumb').textContent='';
+  search.placeholder='Tìm chuyên đề...';
+  document.getElementById('heroTitle').innerHTML=programTitles.explore;
+  document.getElementById('heroDesc').textContent='探索中国 · 1 chuyên đề';
+  const matches='khám phá trung quốc 探索中国'.includes(q);
+  if(matches){
+   const card=make('article','card lesson-card');
+   card.append(make('div','num','探索中国'),make('h2','','Khám phá Trung Quốc'));
+   const links=make('div','lesson-links');
+   const link=make('a','main-link','Mở chuyên đề');
+   link.href='KhamPhaTrungQuoc/index.html';
+   links.append(link);card.append(links);grid.append(card);
+  }else grid.append(make('p','empty','Không tìm thấy kết quả phù hợp.'));
+  return;
+ }
+ document.getElementById('back').hidden=!selected||!!selected.direct;
+ document.getElementById('back').textContent=school?'← Trở về danh sách lớp':'← Trở về các khóa học';
+ document.getElementById('sectionTitle').textContent=selected?'课程目录 · '+selected.count+' bài học':school?'班级 · Danh sách lớp':'课程目录 · Danh sách khóa học';
+ document.getElementById('crumb').textContent=selected?selected.name:'';
+ search.placeholder=selected?'Tìm bài học...':school?'Tìm lớp...':'Tìm khóa học...';
+ document.getElementById('heroTitle').innerHTML=selected?titleFor(selected):programTitles[tab];
+ document.getElementById('heroDesc').textContent=selected?selected.count+' bài học · PPT · Luyện tập 1–'+selected.practiceCount:current.length+(school?' lớp · ':' khóa học · ')+current.reduce((sum,c)=>sum+c.count,0)+' bài học';
+ if(!selected){
+  for(const c of current.filter(c=>!q||c.name.toLowerCase().includes(q)||String(c.level).includes(q))){
+   const b=make('button','card course-card');b.type='button';
+   b.append(make('div','num',courseGroup(c)),make('h2','',c.name),make('div','sub',c.count+' bài học'),make('div','meta','PPT · Luyện tập 1–'+c.practiceCount));
+   b.onclick=()=>{selected=c;search.value='';render();window.scrollTo({top:0,behavior:'smooth'})};
+   grid.append(b);
+  }
+ }else{
+  for(let n=1;n<=selected.count;n++){
+   if(q&&!('bài '+n+' lesson '+n+' 第'+chinese[n-1]+'课').includes(q))continue;
+   const card=make('article','card lesson-card');
+   card.append(make('div','num','LESSON '+String(n).padStart(2,'0')),make('h2','','Bài '+n),make('div','sub','第'+chinese[n-1]+'课'));
+   const links=make('div','lesson-links');
+   const items=[...(selected.type==='hsk'&&selected.level===1&&n<=8?[['Ngữ âm','Ngu-am']]:[]),['PPT','PPT']];
+   items.push(...Array.from({length:selected.practiceCount},(_,i)=>['Luyện tập '+(i+1),'Luyen-tap-'+(i+1)]));
+   for(const [label,folder] of items){const a=make('a',label==='PPT'?'main-link':'',label);a.href=path(selected,n,folder);links.append(a)}
+   card.append(links);grid.append(card);
+  }
+ }
+ if(!grid.children.length)grid.append(make('p','empty','Không tìm thấy kết quả phù hợp.'));
+}
+document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{
+ tab=b.dataset.tab;
+ selected=courses.find(c=>c.direct&&c.tab===tab)||null;
+ search.value='';
+ document.querySelectorAll('[data-tab]').forEach(x=>{x.classList.toggle('active',x===b);x.setAttribute('aria-pressed',String(x===b))});
+ render();
+});
+document.getElementById('back').onclick=()=>{selected=null;search.value='';render()};
+search.addEventListener('input',render);render();
+const hero=document.querySelector('.hero');
+if(window.matchMedia('(pointer:fine) and (prefers-reduced-motion:no-preference)').matches){
+ hero.addEventListener('pointermove',e=>{const r=hero.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;hero.style.transform=`rotateY(${x*3}deg) rotateX(${-y*2}deg)`});
+ hero.addEventListener('pointerleave',()=>hero.style.transform='');
+}
 </script></body></html>
