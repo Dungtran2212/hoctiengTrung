@@ -1,0 +1,2 @@
+Mở index.html bằng Chrome. Camera cần localhost hoặc HTTPS. Giọng đọc tiếng Trung phụ thuộc trình duyệt. Mỗi màn 28 từ; bắn sai phải thử lại.
+3 mạng cho toàn bộ 4 màn, không hồi mạng khi qua màn. Hết mạng chơi lại từ đầu.
