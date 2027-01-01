@@ -10,15 +10,15 @@ CÁCH MỞ
 NỘI DUNG
 12 slide theo SGK Tiếng Trung Quốc 3 – Tập một, Bài 1 (trang 10–14).
 Slide 2 có 8 nhân vật và 6 ký hiệu theo đúng sách giáo khoa. Slide 4/5 có bảng đầy đủ theo tài liệu Word, hiệu ứng làm nổi các âm thuộc Bài 1 rồi chuyển sang thẻ khẩu hình.
-5 trò chơi: ghép âm (4 câu), nghe và chọn (6 câu), khẩu hình (5 câu), thanh điệu (5 câu), thử thách (10 câu).
-Mỗi trò tính 1 sao cho mỗi đáp án đúng ở lần chọn đầu tiên, đồng hồ bắt đầu khi bấm Bắt đầu và tạm dừng khi chuyển slide. Kết quả hiện sau khi hoàn thành. Chơi lại sẽ làm mới kết quả trò đó. Bảng cuối tổng hợp những trò đã hoàn thành.
+5 trò chơi: ghép âm (4 câu), nghe và chọn (13 câu), khẩu hình (13 câu), thanh điệu (16 câu), thử thách (10 câu).
+Mỗi trò tính 1 sao cho mỗi đáp án đúng ở lần chọn đầu tiên, đồng hồ bắt đầu khi bấm Bắt đầu và tạm dừng khi chuyển slide. Câu sai tự chuyển xuống cuối vòng, quay lại cho đến khi con trả lời đúng hết. Kết quả hiển thị điểm lần đầu và số câu đã hoàn thành. Chơi lại sẽ làm mới kết quả trò đó. Bảng cuối tổng hợp những trò đã hoàn thành.
 Giáo viên có thể dạy theo 2–4 buổi hoặc điều chỉnh tùy tiến độ.
 Không tự động đánh giá phát âm của bé. Giáo viên quan sát qua camera.
 
 ÂM THANH
 13 âm trong bài có video và file MP3 trích từ chính video của bạn. Toàn bộ 47 video MP4 gốc đã cắt nằm trong assets/thanh-mau và assets/van-mau để dùng thêm.
-Âm a trong video nguồn ngắn do bản quay kết thúc giữa âm, giáo viên đọc mẫu lại.
-Mẫu từ, câu và thanh điệu dùng giọng Mandarin của hệ điều hành/trình duyệt nếu thiết bị có sẵn. Nếu không có, cô đọc các mẫu trong ghi chú hoặc sử dụng nút Mẫu dành cho cô. Không dùng giọng tiếng Việt thay thế.
+Âm a được cập nhật từ clip ā trong video thanh điệu mới. Có 16 clip khẩu hình thanh điệu a, o, i, u từ video người dùng gửi. Slide 6: bấm nguyên âm, từng thanh, nghe lại hoặc nghe liên tục cả bốn thanh; nhìn đường cao độ và dùng tay minh họa. Slide 10: chọn đúng phiên âm đã nghe, gồm đủ 16 mẫu, câu sai quay lại cuối vòng. Âm e chưa có clip thanh điệu trong video nguồn.
+Mẫu thanh điệu, thanh mẫu và vận mẫu phát từ file gốc. Âm tiết ghép, từ và câu dùng giọng Mandarin của hệ điều hành/trình duyệt nếu thiết bị có sẵn. Nếu không có, cô đọc âm tiết đang hiển thị. Không dùng giọng tiếng Việt thay thế.
 Nhạc nền là nhạc instrumental nguyên bản, được tạo riêng cho bài giảng.
 
 NGUỒN
