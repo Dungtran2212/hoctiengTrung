@@ -1,0 +1,25 @@
+BÀI 1 – CHÚNG EM HỌC PHÁT ÂM (1)
+=================================
+CÁCH MỞ
+1. Giải nén toàn bộ ZIP vào một thư mục.
+2. Mở index.html bằng Chrome hoặc Microsoft Edge (không cần máy chủ).
+3. Chọn Toàn màn hình ⛶ khi chia sẻ màn hình. Dùng mũi tên trái/phải hoặc nút Trước/Tiếp.
+4. Bấm nút Nhạc để bật nhạc nền. Nhạc tự hạ âm lượng khi phát mẫu; mặc định tắt.
+5. Bấm Ghi chú để xem lời dẫn và gợi ý dành cho giáo viên; đóng ghi chú trước khi chiếu cho học sinh.
+
+NỘI DUNG
+12 slide theo SGK Tiếng Trung Quốc 3 – Tập một, Bài 1 (trang 10–14).
+Slide 2 có 8 nhân vật và 6 ký hiệu theo đúng sách giáo khoa. Slide 4/5 có bảng đầy đủ theo tài liệu Word, hiệu ứng làm nổi các âm thuộc Bài 1 rồi chuyển sang thẻ khẩu hình.
+5 trò chơi: ghép âm (4 câu), nghe và chọn (6 câu), khẩu hình (5 câu), thanh điệu (5 câu), thử thách (10 câu).
+Mỗi trò tính 1 sao cho mỗi đáp án đúng ở lần chọn đầu tiên, đồng hồ bắt đầu khi bấm Bắt đầu và tạm dừng khi chuyển slide. Kết quả hiện sau khi hoàn thành. Chơi lại sẽ làm mới kết quả trò đó. Bảng cuối tổng hợp những trò đã hoàn thành.
+Giáo viên có thể dạy theo 2–4 buổi hoặc điều chỉnh tùy tiến độ.
+Không tự động đánh giá phát âm của bé. Giáo viên quan sát qua camera.
+
+ÂM THANH
+13 âm trong bài có video và file MP3 trích từ chính video của bạn. Toàn bộ 47 video MP4 gốc đã cắt nằm trong assets/thanh-mau và assets/van-mau để dùng thêm.
+Âm a trong video nguồn ngắn do bản quay kết thúc giữa âm, giáo viên đọc mẫu lại.
+Mẫu từ, câu và thanh điệu dùng giọng Mandarin của hệ điều hành/trình duyệt nếu thiết bị có sẵn. Nếu không có, cô đọc các mẫu trong ghi chú hoặc sử dụng nút Mẫu dành cho cô. Không dùng giọng tiếng Việt thay thế.
+Nhạc nền là nhạc instrumental nguyên bản, được tạo riêng cho bài giảng.
+
+NGUỒN
+Bản soạn bài của giáo viên; SGK Tiếng Trung Quốc 3 – Tập một (trang bìa, 4, 6 và 10); video khẩu hình giáo viên cung cấp. Hình gấu trúc và mẹ-con là minh họa mới.
