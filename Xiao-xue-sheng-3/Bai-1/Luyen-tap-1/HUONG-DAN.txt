@@ -1,0 +1,19 @@
+LUYỆN TẬP 1 – Bài 1: Chúng em học phát âm (1)
+Mở index.html bằng Chrome hoặc Edge sau khi giải nén; giữ thư mục assets cùng cấp.
+Đi tới slide bằng menu, phím trái/phải hoặc nút Trước/Tiếp. Nhạc nền bật/tắt theo ý cô.
+Câu sai xếp về cuối vòng; điểm tính theo lần trả lời đầu, lượt đúng/sai tính tất cả lần trả lời. Thời gian không chạy khi rời trò chơi.
+Chế độ Đọc ngẫu nhiên do giáo viên ghi nhận, không tự chấm phát âm.
+
+ÂM THANH
+- Track 1-3: 12 thanh điệu a, yi, wu; nút nghe cả hàng phát lần lượt các mẫu này.
+- Track 1-4: trò bóng lấy các mẫu gốc, chọn ngẫu nhiên một thanh cho mỗi bóng (ba câu mỗi lượt).
+- Track 1-5 và 1-6: tám âm tiết minh họa bā, pá, mǎ, fà, dà, tǎ, ná, lā; mẫu d và t dùng trong thử thách tờ giấy.
+- Track 1-7: đủ 12 âm tiết trang 14, cả phần nghe chọn và đọc.
+- Trò ghép âm: 12 câu sử dụng tám âm tiết có bản ghi trong CD (bā, pá, dà, tǎ, bà, pǐ, dī, tù), trong đó bốn âm lặp lại để ôn; toàn bộ phát âm mẫu từ CD, không dùng giọng máy.
+- Hai bảng tự luyện đọc ở trang 12–13: mỗi hàng có nút Thu âm, Dừng thu và Nghe lại. Con đọc cả hàng rồi nghe giọng của mình. Bản thu chỉ lưu tạm trong bộ nhớ của trang, không tải lên đâu; thu lại sẽ thay bản cũ. Khi tải lại trang hoặc đóng trình duyệt, bản thu biến mất. Chrome/Edge cần quyền microphone; nếu trình duyệt chặn mic trên file cục bộ, mở qua localhost hoặc một trang HTTPS. Nhạc nền tự tắt trong lúc thu để tránh lọt nhạc; cô có thể bật lại sau.
+- Không ghép cơ học từ thanh mẫu và vận mẫu thành âm tiết.
+- DOI-CHIEU-AUDIO.csv ghi track và khoảng cắt để cô có thể đối chiếu với bản gốc.
+Nguồn: SGK Tiếng Trung Quốc 3 – Tập một, trang 11–14, và các bản ghi CD người dùng cung cấp.
+
+PHẢN HỒI TRÒ CHƠI
+Đúng: lời khen Excellent! kèm tiếng vỗ tay, reo hò. Sai: mặt khóc nhẹ và hai tiếng báo sai. Câu sai quay lại cuối vòng, không phát lại âm mẫu trong trò nghe.
