@@ -1,8 +1,11 @@
 HSK 4 · 第十课：幸福的标准
+BẢN CHỈNH LẠI THEO PPT GỐC CỦA GIÁO VIÊN
 
-CÁCH MỞ:
-1. Giải nén toàn bộ ZIP, giữ index.html, images/ và audio/ cùng một cấp.
-2. Mở index.html hoặc đưa toàn bộ thư mục vào GitHub Pages. Nếu đặt bài trong thư mục con, nút về trang chủ trỏ ../index.html như form cũ.
-3. 5 audio giáo trình là bản MP3 người dùng gửi, giữ nguyên từng byte.
-4. Ảnh khởi động và ảnh bìa đều nằm trong ZIP. Giọng đọc nút 听 ở từ và câu ví dụ dùng giọng tiếng Trung của thiết bị. Luyện viết tay hoạt động không cần mạng; nút trình diễn thứ tự nét cần Internet và HanziWriter.
-5. 5 bài khóa, 30 từ được lấy từ ảnh trang giáo trình trong PPT nguồn. Các slide văn bản lẫn từ vựng không thuộc Bài 10 đã không sử dụng. Câu hỏi nghe/đọc hiểu, ví dụ và bài luyện tập được biên soạn theo các bài khóa. Không có bài đọc bổ sung.
+Giải nén toàn bộ ZIP. Giữ index.html, images/ và audio/ cùng một cấp, mở index.html hoặc tải nguyên thư mục lên GitHub Pages.
+Nguồn nội dung: PPT (VN) BÀI 10 - GIÁO TRÌNH CHUẨN HSK 4.pptx.
+- 34 mục từ theo bảng từ vựng các slide 5, 18, 28, 36, 38, 51 (giữ cả mục xuất hiện lặp số thứ tự). Ví dụ, cụm từ, chú thích và khung một/hai cột theo slide. Những mục không có ví dụ ở PPT không thêm ví dụ mới. Sửa pinyin 方向 thành fāngxiàng.
+- 5 bài khóa theo ảnh sách trong PPT. Từ vựng một số slide 34–59 không trùng với bài khóa, vẫn giữ nguyên theo yêu cầu dùng PPT làm nguồn nội dung.
+- Ngữ pháp và các câu luyện có sẵn theo PPT. Bài ví dụ điền từ ở 其中, 所有／一切／全部 và 举行／举办 lấy câu/cụm từ gốc từ PPT, chuyển từ khóa thành chỗ trống. Đáp án tự luận là gợi ý.
+- 15 câu kéo thả tổng hợp từ slide 61, 62, 64; slide 65 giống hệt slide 61, chỉ giữ một lần. Slide 42 và 43 trùng nội dung, chỉ trình bày một lần.
+- Giữ câu hỏi nghe/đọc hiểu đã biên soạn theo bài khóa từ bản cũ. Khởi động 2 dùng đúng câu hỏi và lựa chọn slide 4.
+- 5 MP3 gốc không cắt ghép. Hình ảnh nằm trong ZIP. Hai ảnh trong thẻ từ lấy nguyên từ PPT. Nút 听 dùng giọng Trung của trình duyệt; viết tay chạy offline, trình diễn nét HanziWriter cần Internet.
