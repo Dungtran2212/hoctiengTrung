@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第十课 · 幸福的标准 | HSK 4</title>
+<style>:root{--paper:#f6f0e3;--ivory:#fffcf4;--ink:#263d34;--jade:#315748;--red:#a34736;--gold:#b1945e;--line:#d8cbb0;--muted:#776b56;--serif:"KaiTi","STKaiti","Noto Serif CJK SC","Songti SC",serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:20px/1.65 "Noto Sans CJK SC","Microsoft YaHei","PingFang SC",Arial,sans-serif}
+button,select,input,textarea{font:inherit}
+button{cursor:pointer;color:var(--jade);border:1px solid var(--line);background:var(--ivory);border-radius:8px;padding:8px 15px;transition:background .15s,border-color .15s}
+button:hover{background:#efe5ce;border-color:#b9a06c}
+button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #ba9250;outline-offset:3px}
+button:disabled{opacity:.5;cursor:not-allowed}
+.masthead{background:#24483e;color:#fff6df;border-bottom:4px double #bb9b62;position:relative;overflow:hidden}
+.head-inner{max-width:1280px;margin:auto;display:flex;gap:23px;align-items:center;padding:23px 32px;position:relative}
+.seal{font:700 26px/1.15 var(--serif);border:2px solid #d8bb7d;background:#a34736;color:#fff4d4;display:grid;place-content:center;text-align:center;width:68px;height:75px;flex:none;border-radius:4px;box-shadow:inset 0 0 0 3px #a34736,inset 0 0 0 4px #d8bb7d}
+.course{font-size:14px;letter-spacing:.17em;color:#dac28e;font-weight:bold}
+h1{font:700 clamp(31px,4.4vw,55px)/1.2 var(--serif);margin:3px 0 4px;letter-spacing:.06em}
+.masthead p{margin:0;font-size:17px;color:#eadfc6}
+.head-art{margin-left:auto;font:700 86px/.9 var(--serif);color:#d8c59b;opacity:.14;transform:rotate(-8deg);display:flex;gap:12px;pointer-events:none}
+nav{position:sticky;top:0;z-index:5;background:#f8f1e2;border-bottom:1px solid var(--line);box-shadow:0 4px 12px #52482d10}
+.nav-inner{max-width:1280px;margin:auto;padding:9px 30px;display:flex;gap:5px;overflow-x:auto;scrollbar-width:thin}
+nav button{white-space:nowrap;flex:1;background:transparent;border:1px solid transparent;font-weight:700;padding:7px 13px;font-size:18px;border-radius:7px}
+nav button.active{background:var(--jade);color:#fff8e6;border-color:var(--jade)}
+main{max-width:1250px;margin:auto;padding:26px 32px 54px;min-height:70vh}
+.page-title{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin:0 0 18px}
+.page-title h2{font:700 34px var(--serif);color:var(--jade);margin:0}
+.page-title p{font-size:19px;color:var(--muted);margin:0}
+section{margin:0 0 32px;scroll-margin-top:90px}
+section+section{border-top:1px solid var(--line);padding-top:23px}
+h3{font:700 27px var(--serif);color:var(--red);margin:0 0 16px;display:flex;align-items:center;gap:10px}
+h3:before{content:"";width:4px;height:23px;background:var(--gold);border-radius:4px}
+h4{font-size:22px;margin:16px 0 8px;color:var(--jade)}
+p{margin:8px 0}
+small,.muted{color:var(--muted);font-size:16px}
+.vocab-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:10px}
+.word{display:flex;flex-direction:column;align-items:center;min-height:144px;background:var(--ivory);border-radius:12px;border:1px solid var(--line);padding:9px;box-shadow:0 2px 0 #d6c5a43b}
+.word-open{width:100%;border:0;background:transparent;flex:1;padding:3px;display:grid;justify-items:center;align-content:center;gap:3px}
+.han{font:700 clamp(29px,3.2vw,43px)/1.3 var(--serif);color:var(--jade)}
+.py{font-family:Arial,sans-serif;color:var(--red);font-size:17px}
+.listen{padding:4px 11px;border:1px solid #d1dace;background:#eef1e8;font-size:16px}
+.primary{background:var(--jade);border-color:var(--jade);color:white;font-weight:700}
+.primary:hover{background:#476f5d;color:white}
+.actions{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:14px}
+audio{display:block;width:min(100%,650px);margin:8px 0 16px}
+.question{padding:8px 0 12px;margin:0;border-bottom:1px dashed #dacdb2}
+.question:last-child{border-bottom:0}
+.qtext{font-weight:600;font-size:22px}
+.options{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0}
+.option{border:1px solid #d7c9ae;background:var(--ivory);padding:6px 12px;border-radius:8px;cursor:pointer}
+.option:has(input:checked){background:#e5ede1;border-color:#6e937c}
+.option input{accent-color:var(--jade);margin-right:7px}
+.good{background:#dcebd9!important;border-color:#729b75!important}
+.bad{background:#f4dcd6!important;border-color:#bb7767!important}
+.feedback{min-height:1.3em;font-size:17px;color:var(--jade);margin:7px 0}
+.locked{padding:12px 16px;background:#eee6d2;border-radius:8px;color:var(--muted);display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.text-body{background:var(--ivory);padding:12px 22px;border-left:3px solid var(--gold);border-radius:0 12px 12px 0;font-size:24px;line-height:1.9}
+.dialogue{display:flex;gap:10px;margin:10px 0}
+.speaker{flex:0 0 86px;font-weight:700;color:var(--jade)}
+.highlight{color:#a34736;font-weight:700}
+.openq{padding:12px 0;border-bottom:1px dashed var(--line)}
+.openq p{margin:0 0 6px}
+details{margin:7px 0;font-size:17px}
+summary{cursor:pointer;color:var(--red);width:fit-content;font-weight:600}
+.reference{color:var(--jade);background:#e9eee3;padding:8px 12px;border-radius:7px;margin:6px 0}
+input[type=text],textarea,select{border:1px solid #cdbd9d;border-radius:7px;padding:6px 10px;background:#fffdf6;color:var(--ink);max-width:100%}
+textarea{display:block;width:100%;min-height:47px;resize:vertical;font-size:18px}
+.inline{width:clamp(180px,35vw,390px);font-size:19px;vertical-align:baseline;margin:3px}
+.formula-board{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 18px}
+.formula{padding:10px 16px;border-radius:8px;background:#e5ece1;color:var(--jade);font-size:25px;font-weight:700;border-left:3px solid #809d82}
+.example{margin:8px 0;font-size:23px}
+.compare{width:100%;border-collapse:collapse;font-size:19px;min-width:460px}
+.compare th,.compare td{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+.compare thead{background:#e5eadb;color:var(--jade)}
+.table-wrap{overflow-x:auto}
+.warm-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}
+.warm-item{min-width:0}
+.photo-button{display:block;position:relative;width:100%;padding:0;overflow:hidden;background:#e8dfcc;border:0;border-radius:10px}
+.photo-button img{width:100%;aspect-ratio:1.5;object-fit:contain;display:block}
+.letter{position:absolute;left:6px;top:6px;color:#fff;background:var(--jade);padding:2px 8px;border-radius:5px;font-size:16px}
+.warm-item select,.warm-item input{width:100%;margin-top:5px}
+.wordbank{display:flex;gap:7px;flex-wrap:wrap;margin:8px 0 15px}
+.wordbank span{display:inline-block;color:var(--jade);background:var(--ivory);border:1px solid var(--line);border-radius:50px;padding:5px 12px}
+.class-photo{width:min(100%,485px)}
+.class-photo img{aspect-ratio:auto}
+dialog{width:min(1080px,95vw);max-height:93dvh;border:3px double var(--gold);border-radius:17px;background:var(--ivory);color:var(--ink);padding:clamp(18px,4vw,42px);box-shadow:0 22px 70px #0c241c55;overflow:auto}
+dialog::backdrop{background:#102b25b5}
+.dialog-top{display:flex;align-items:flex-start;justify-content:space-between;gap:15px}
+.close{position:sticky;top:0;background:#f0e7d2;z-index:1;font-size:17px;flex:none}
+.big-han{font:700 clamp(64px,9vw,112px)/1.12 var(--serif);color:var(--jade);margin:0}
+.big-py{font-size:clamp(25px,4vw,38px);margin:4px 0;color:var(--red);font-family:Arial,sans-serif}
+.modal-example{font-size:clamp(23px,2.8vw,32px);line-height:1.65;margin:10px 0}
+.modal-section{border-top:1px solid var(--line);padding-top:14px;margin-top:17px}
+.modal-section h3{font-size:23px}
+.modal-image{display:block;width:100%;max-height:76vh;object-fit:contain;margin-top:10px}
+.write-row{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}
+.write-cell{position:relative;width:112px;height:112px;border:1px solid #c1ad82;background:linear-gradient(90deg,transparent 49.5%,#dfd0b3 50%,transparent 50.5%),linear-gradient(transparent 49.5%,#dfd0b3 50%,transparent 50.5%),#fff}
+.write-cell span{font:75px var(--serif);color:#31574825;position:absolute;inset:0;display:grid;place-items:center;pointer-events:none}
+canvas{position:relative;width:100%;height:100%;touch-action:none;display:block}
+footer{text-align:center;padding:14px;color:var(--muted);font-size:15px}
+[hidden]{display:none!important}
+@media(max-width:700px){.head-inner{padding:17px 16px;gap:12px}.seal{width:48px;height:57px;font-size:20px}.head-art{display:none}.course{font-size:12px}.masthead p{font-size:14px}.nav-inner{padding:7px 10px}nav button{font-size:16px;padding:6px 11px}main{padding:18px 15px 34px}.page-title h2{font-size:29px}.page-title p{font-size:16px}h3{font-size:24px}.vocab-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.word{min-height:120px}.warm-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.text-body{font-size:21px;padding:10px 12px}.speaker{flex-basis:auto}.dialogue{display:block}.speaker{display:block}.formula{font-size:21px}.qtext{font-size:20px}.inline{width:min(100%,260px)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* Bài 14 visual template: antique paper, cream cards, fixed lesson index. */
+:root{--paper:#f1e9d7;--ivory:#fffbf2;--ink:#293e35;--jade:#2e5142;--red:#9a5437;--gold:#b99c6b;--line:#cbb38e}
+body{font:20px/1.7 "Segoe UI","Noto Sans","Microsoft YaHei","PingFang SC",sans-serif}
+.lesson-banner{position:relative;min-height:240px;height:clamp(240px,28vw,360px);background:#315748;border-bottom:3px solid #b99c6b}
+.banner-title{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:20px;color:#fff9e8;text-shadow:0 2px 8px #142d23}
+.banner-title span{font-weight:700;font-size:clamp(17px,2vw,25px)}
+.banner-title h1{font:700 clamp(32px,4.6vw,61px)/1.35 var(--serif);margin:8px 0}
+.banner-title p{font-size:clamp(16px,2.1vw,25px);margin:5px 0}
+body>nav{background:#f7edd9;border:1px solid #cbb38e;border-radius:14px;box-shadow:0 4px 0 #e1d0ae;z-index:80}
+.nav-inner{padding:10px;gap:7px;max-width:none}
+nav button{background:#fff8ea;border:1px solid #c3a67b;border-radius:8px;font-weight:650;color:#27483b}
+nav button.active{background:#2e5142;color:white}
+.nav-home{display:block;color:#725b3d;text-decoration:none;font-size:16px;padding:9px 13px;border-top:1px dashed #cbb38e}
+main{padding:16px 24px 40px;max-width:1160px}
+.page-title{display:block;margin:16px 0;background:#fffbf2;border:1px solid #cbb38e;border-radius:14px;padding:20px;text-align:center;box-shadow:0 3px #e1d0ae}
+.page-title h2{font-weight:700;color:#2d4d40;font-family:Arial,'Microsoft YaHei',sans-serif;font-size:clamp(25px,3vw,34px)}
+.page-title p{font-size:20px;margin:5px 0;color:#56685b}
+.page>section{padding:20px 24px;margin:16px 0;background:#fffbf2;border:1px solid #cbb38e;border-radius:14px;box-shadow:0 3px #e1d0ae}
+.page>section h3{font-family:Arial,'Microsoft YaHei',sans-serif;color:#2d4d40;font-size:clamp(23px,2.4vw,30px);margin-bottom:15px}
+.page>section h3:before{display:none}
+h4{color:#9a5437}
+.vocab-grid{grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:14px}
+.word{min-height:165px;background:#f8f0df;border:1px solid #d0b68e;padding:13px;border-radius:12px;box-shadow:0 3px 0 #e1d0ae}
+.word-open .han{font:700 clamp(32px,3.7vw,46px) 'Noto Serif SC','Microsoft YaHei',serif}
+.word-open .py{font-size:19px;font-weight:700}
+.word .listen{background:#fff8ea;border:1px solid #c3a67b;padding:5px 12px;color:#315345}
+.question{background:#f5ead5;border-left:4px solid #c8894a;border-radius:7px;padding:13px 15px;margin:10px 0;border-bottom:0}
+.options{display:grid;gap:7px}
+.option{background:#fff8ee}
+.text-body{background:#f5ead5;border-left:4px solid #c8894a}
+.dialogue{padding:6px 0}
+.speaker{color:#9a5437}
+.formula-board{background:#e8eee5;padding:15px;border-radius:12px}
+.formula{flex:1;min-width:170px;text-align:center;background:#d9e7dc;border:1px solid #91b39f;border-radius:11px;padding:18px 11px}
+.example{padding:8px 0;border-bottom:1px dashed #d7c19c}
+.example:last-child{border:0}
+.openq{border-bottom:1px dashed #cbb38e}
+summary{color:#315144}
+.reference{background:#e8eee3}
+.warm-top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+#warmCount{border-radius:8px;background:#e8eee2;color:#315144;padding:7px 13px;font-weight:bold}
+#warmBank{padding:12px 0;gap:9px}
+#warmBank button{background:#f8f0df;font-weight:700}
+#warmBank button small{display:block;font-weight:400;font-size:14px;color:#9a5437}
+.warm-grid{gap:14px}
+.warm-item{background:#fffdf7;border:1px solid #d6bd94;border-radius:12px;padding:9px}
+.warm-item .photo-button{background:#eae0cd}
+.warm-item input{font-size:17px}
+dialog{background:#fff9eb;border:2px solid #bda16d;border-radius:16px;color:#293e35}
+.modal-section h3{font-family:Arial,'Microsoft YaHei',sans-serif}
+#readingPopup{position:fixed;z-index:99;width:min(300px,calc(100vw - 24px));padding:14px;background:#fff9eb;border:1px solid #bda16d;border-radius:12px;box-shadow:0 8px 24px #293e3533}
+.pop-row{display:flex;justify-content:space-between;align-items:flex-start}
+#popHan{font-size:32px;font-weight:700;color:#a43e32;line-height:1.3}
+#popPy{color:#a44834;font-weight:700}
+#popPos{font-size:17px;color:#6b6759}
+#popVi{font-size:21px;margin:4px 0 10px}
+.reading-new{display:inline-block;font:inherit;padding:0 1px;line-height:inherit;background:transparent;border:0;color:#b23030;font-weight:700;vertical-align:baseline;border-radius:4px}
+.reading-new:hover,.reading-new[aria-expanded="true"]{background:#dce7d9}
+.stroke-item{margin:10px 0;border-bottom:1px dashed #cbb38e;padding:12px 0}.stroke-pair{display:flex;flex-wrap:wrap;gap:20px}.stroke-box{width:180px;height:180px;border:1px solid #cbb38e;background:#fffdf6}.stroke-status{font-size:17px}
+@media(min-width:901px){body>nav{position:fixed;left:14px;top:var(--sidebar-top,16px);width:255px;max-height:calc(100vh - var(--sidebar-top,16px) - 14px);overflow:auto;display:flex;flex-direction:column}.nav-inner{display:flex;flex-direction:column;overflow:visible}.nav-inner button{text-align:left;width:100%;padding:10px 15px}body>main{width:calc(100% - 285px);max-width:none;margin:0 0 0 285px}.nav-home{margin:0 11px 6px}}
+@media(max-width:900px){body>nav{position:sticky;top:0;border-radius:0;overflow-x:auto;display:flex;align-items:center}.nav-inner{overflow-x:visible;padding:7px;flex-shrink:0}.nav-home{white-space:nowrap;border:0;padding:9px 10px}main{margin:auto;width:100%;padding:12px 15px 30px}.page>section{padding:16px}.vocab-grid{grid-template-columns:repeat(auto-fit,minmax(145px,1fr))}.lesson-banner{min-height:200px;height:220px}}
+@media(max-width:600px){.word{min-height:145px}.vocab-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.warm-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.page>section{padding:13px}.page-title{padding:15px}.lesson-banner{height:205px}.warm-top button{font-size:15px;padding:6px 10px}}
+.warm-item .photo-button img{aspect-ratio:1.17;object-fit:cover;object-position:center}
+
+/* Dialogue layout: keep all speaker names together. */
+.text-body .dialogue{display:grid;grid-template-columns:4.7em minmax(0,1fr);align-items:start;gap:12px}
+.text-body .speaker{white-space:nowrap;word-break:keep-all;min-width:0}
+.text-body .dialogue>span:nth-child(2){min-width:0;overflow-wrap:anywhere}
+@media(max-width:700px){.text-body .dialogue{display:block}.text-body .speaker{display:block;margin-bottom:3px}}
+
+/* Contextual dictionary: all words are interactive, but only new vocabulary stays red. */
+.text-body .reading-word{display:inline-block;font:inherit;line-height:inherit;vertical-align:baseline;color:inherit;background:transparent;border:0;box-shadow:none;border-radius:3px;padding:0;margin:0;cursor:pointer;white-space:nowrap;text-decoration:none}
+.text-body .reading-word.reading-new{color:#a43e32;font-weight:700}
+.text-body .reading-word:hover,.text-body .reading-word[aria-expanded="true"]{background:#dce7d9;box-shadow:none}
+.text-body .reading-word:focus-visible{outline:2px solid #b1945e;outline-offset:1px}
+
+/* Centered word banks and direct drag-to-fill targets. */
+.drag-bank{justify-content:center;align-items:stretch;gap:10px;margin:12px auto 20px}
+.drag-bank .drag-token{background:#f8f0df;border:1px solid #cbb38e;border-radius:10px;padding:10px 15px;font-size:clamp(18px,2vw,24px);font-weight:700;cursor:grab;min-width:76px;transition:background .15s,opacity .15s}
+.drag-token small{display:block;font:400 15px/1.55 Arial,sans-serif;color:#985044;margin-top:3px}
+.drag-bank .drag-token.picked{background:#dce8d9;border:2px solid #315748;box-shadow:0 0 0 2px #31574822}
+.drag-bank .drag-token.used{opacity:.3;cursor:default;text-decoration:none;box-shadow:none}
+.drop-slot{display:inline-flex;align-items:center;justify-content:center;vertical-align:baseline;min-width:4.2em;min-height:2.1em;padding:3px 10px;margin:0 .13em;border:2px dashed #b99c6b;border-radius:8px;background:#fffdf6;color:#315748;font-weight:700;line-height:1.5;cursor:pointer;white-space:nowrap}
+.drop-slot.filled{border-style:solid;background:#eee8d6;cursor:grab}
+.drop-slot.drag-over{border-color:#315748;background:#dce8d9;box-shadow:0 0 0 3px #31574822}
+.warm-item .drop-slot{display:flex;width:100%;min-height:48px;margin:8px 0 0}
+.review-drag+.review-drag{margin-top:24px}
+.drag-q{line-height:1.9}
+#strokeLab:has(.stroke-item){display:grid;gap:9px}
+@media(max-width:600px){.drag-bank{gap:7px}.drag-bank .drag-token{padding:8px 10px;min-width:66px;font-size:18px}.drag-token small{font-size:13px}.drop-slot{min-width:3.8em}}
+/* Word bank between both photo rows. */
+#warmGroup .drag-bank{margin:20px auto;justify-content:center;align-items:stretch}
+@media(max-width:700px){#warmGroup .warm-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}#warmGroup .warm-item{padding:5px}#warmGroup .drop-slot{min-width:0;min-height:38px;padding:3px;font-size:clamp(14px,3.5vw,20px);white-space:normal;overflow-wrap:anywhere}#warmGroup .drag-bank{margin:14px auto}}
+
+/* Lacquer and celadon navigation; balanced illustration and oral-response cards. */
+body>nav{background:linear-gradient(160deg,#f8eed9,#f4e3c3);border-color:#c4a36d;box-shadow:0 4px 0 #d9bf90,0 8px 20px #72512a14}
+#nav{gap:9px}
+#nav button{--menu-bg:#e5eee1;--menu-fg:#305344;--menu-line:#a9c5ab;--menu-accent:#719773;background:var(--menu-bg);color:var(--menu-fg);border:1px solid var(--menu-line);border-left:5px solid var(--menu-accent);border-radius:9px;min-height:49px;font-weight:700;text-align:left;box-shadow:0 2px 0 #754d1610;transition:background .16s,box-shadow .16s}
+#nav button:nth-child(1),#nav button:nth-child(7){--menu-bg:#f6e4d8;--menu-fg:#8e4538;--menu-line:#d5a493;--menu-accent:#b96651}
+#nav button:nth-child(3),#nav button:nth-child(6){--menu-bg:#e1ecec;--menu-fg:#315b60;--menu-line:#9fbfc1;--menu-accent:#65999b}
+#nav button:nth-child(4){--menu-bg:#f5e8c7;--menu-fg:#785b24;--menu-line:#d7ba7d;--menu-accent:#be9a51}
+#nav button:nth-child(5){--menu-bg:#eee2ed;--menu-fg:#734d69;--menu-line:#c7adbf;--menu-accent:#a87f9d}
+#nav button:hover{box-shadow:0 0 0 2px #b99b6840}
+#nav button.active{background:#315748;color:#fff9e9;border-color:#315748;border-left-color:#d9b878;box-shadow:0 2px 0 #1e3b2e30}
+#nav button:focus-visible,.nav-home:focus-visible,.speaking-card textarea:focus-visible{outline:2px solid #a56c38;outline-offset:2px}
+body>nav .nav-home{color:#78532e;text-align:center;font-weight:650;background:#f8ecd4;border:1px solid #cbb38a;border-radius:8px;padding:10px 8px}
+@media(min-width:901px){
+  body{--lesson-side-width:clamp(242px,19vw,285px)}
+  body>nav{width:var(--lesson-side-width);left:12px;padding:10px;align-items:stretch}
+  body>nav #nav{width:100%;max-width:none;min-width:0;margin:0;padding:3px;align-items:stretch;gap:10px}
+  body>nav #nav button{width:100%;flex:0 0 auto;text-align:left;padding:12px 17px;min-height:54px;font-size:19px}
+  body>nav .nav-home{display:block;margin:13px 3px 3px}
+  body>main{width:calc(100% - var(--lesson-side-width) - 32px);margin-left:calc(var(--lesson-side-width) + 32px)}
+}
+@media(max-width:900px){
+  body>nav{padding:4px 6px}
+  #nav{display:flex;flex-direction:row}
+  #nav button{flex:0 0 auto;min-height:44px;padding:8px 13px;white-space:nowrap;text-align:center;border-left-width:3px}
+  body>nav .nav-home{margin:0 5px 0 0;flex-shrink:0}
+}
+
+.page>section.speaking-section{padding:clamp(16px,2vw,26px);border:1px solid #c9aa76;background:#fffaf0;border-radius:16px;box-shadow:0 4px 0 #e2cfa7}
+.speaking-section .speaking-heading{display:flex;align-items:center;gap:12px;margin:0 0 22px;padding:0 0 13px;border-bottom:1px solid #d8c098;color:#315748;font-weight:700;font-size:clamp(23px,2.4vw,32px)}
+.speaking-heading span:first-child{font:700 clamp(17px,1.6vw,22px)/1.3 var(--serif);color:#fff7e7;background:#a65343;padding:.35em .7em;border-radius:5px;border:1px solid #8d4032;white-space:nowrap}
+.speaking-heading span:last-child{font-family:var(--serif)}
+.speaking-layout{display:flex;flex-direction:column;align-items:stretch;gap:clamp(20px,2.6vw,32px);max-width:1100px;margin:auto}
+.speaking-photo{padding:10px;border:3px double #bb985f;background:#f1e2c3;border-radius:11px;box-shadow:0 4px 0 #e3d1ae;width:min(100%,570px);margin:0 auto;min-width:0}
+.speaking-photo .class-photo{width:100%;max-width:none;background:#f8edd8;border-radius:5px;box-shadow:none}
+.speaking-photo .class-photo img{width:100%;height:auto;aspect-ratio:auto;object-fit:contain;display:block}
+.speaking-questions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2vw,22px);min-width:0;align-items:stretch}
+.speaking-card{--ask-head:#46715b;--ask-body:#eaf0e4;--ask-line:#9ab59b;display:grid;grid-template-rows:auto 1fr;background:var(--ask-body);border:1px solid var(--ask-line);border-radius:11px;overflow:hidden;min-width:0;box-shadow:0 3px 0 #b09b7630}
+.speaking-card:nth-child(2){--ask-head:#a45b45;--ask-body:#f7e8dc;--ask-line:#cda28b}
+.speaking-card label{display:flex;gap:12px;align-items:center;margin:0;background:var(--ask-head);color:#fffaf0;padding:clamp(12px,1.5vw,19px);font-size:clamp(19px,1.7vw,24px);font-weight:700;line-height:1.6;min-height:92px;border-bottom:2px solid #c4a476}
+.speaking-no{flex:none;display:inline-grid;place-items:center;background:#f9edcf;color:var(--ask-head);border-radius:5px;width:1.75em;height:1.75em;line-height:1;font-size:.86em;font-family:var(--serif);border:1px solid #d2bb88}
+.speaking-answer{padding:14px}
+.speaking-card textarea{display:block;width:100%;resize:vertical;min-height:108px;font-size:19px;line-height:1.6;padding:12px 14px;border:1px solid var(--ask-line);background:#fffdf6;border-radius:7px;margin:0}
+@media(max-width:750px){.speaking-questions{grid-template-columns:minmax(0,1fr)}.speaking-card label{min-height:0;font-size:20px}.speaking-card textarea{min-height:90px}.speaking-section .speaking-heading{margin-bottom:16px}}
+/* 13 · Oral warm-up: an illustrated, arch-framed conversational lesson. */
+.oral-scenes{display:grid;gap:24px}
+.oral-situation{--scene-paper:#eadbc0;--scene-border:#c2a16d;--scene-ink:#345346;display:grid;grid-template-columns:minmax(0,1.34fr) minmax(0,1fr);gap:clamp(20px,3vw,42px);border:1px solid #d8c39c;border-top:3px solid var(--scene-border);border-radius:14px;background:#fffaf0;padding:clamp(18px,3vw,38px);align-items:center;min-width:0}
+.oral-situation.scene-1{--scene-paper:#dce8d8;--scene-border:#96b09a;--scene-ink:#36594b}
+.oral-situation.scene-2{--scene-paper:#eddbcb;--scene-border:#bf947c;--scene-ink:#87503e}
+.oral-copy{min-width:0}
+.oral-tag{font-size:clamp(13px,1.5vw,17px);font-weight:700;letter-spacing:.04em;color:#a46d42;margin:0 0 11px}
+.oral-copy h4{font:800 clamp(29px,3.9vw,49px)/1.25 var(--serif);color:#315748;margin:0 0 6px}
+.oral-topic-vi{font-size:clamp(17px,1.7vw,23px);color:#926744;margin:0 0 24px}
+.oral-question{border-bottom:1px dashed #cab894;padding:12px 0 20px;margin:0 0 12px}
+.oral-question:last-child{margin-bottom:0}
+.oral-step{color:#a46d42;font-size:clamp(15px,1.5vw,18px);font-weight:700;margin-bottom:9px}
+.oral-question-line{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.oral-question-line p{font:700 clamp(24px,2.8vw,36px)/1.42 var(--serif);color:#2e4c3f;min-width:0;flex:1 1 210px;margin:0}
+.oral-listen,.oral-keyword{background:#365747;color:#fffaf0;border:1px solid #365747;border-radius:100px;white-space:nowrap;padding:9px 14px;flex:none;font:600 16px/1.25 Arial,sans-serif}
+.oral-listen:hover,.oral-keyword:hover{background:#244738}
+.oral-vi{font-size:clamp(16px,1.65vw,21px);color:#776d61;line-height:1.55;margin:12px 0 2px}
+.oral-frame{position:relative;isolation:isolate;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:clamp(28px,3.5vw,48px) clamp(13px,2.2vw,30px) clamp(24px,3vw,36px);background:var(--scene-paper);border:6px double var(--scene-border);border-radius:48% 48% 22px 22px / 29% 29% 22px 22px;max-width:445px;width:100%;margin:auto;min-width:0;overflow:hidden}
+.oral-frame:before,.oral-frame:after{content:"";position:absolute;width:29px;height:29px;border:1px solid var(--scene-border);border-radius:50% 8px 50% 8px;transform:rotate(45deg);opacity:.55;pointer-events:none}
+.oral-frame:before{top:19%;left:12px}
+.oral-frame:after{bottom:6%;right:15px}
+.oral-caption{font:700 clamp(22px,2.4vw,32px)/1.4 var(--serif);text-align:center;color:var(--scene-ink);margin-top:12px}
+.oral-caption-vi{text-align:center;font-size:clamp(15px,1.5vw,18px);color:#85684f;margin:0}
+.oral-photo{width:min(100%,250px);aspect-ratio:3/4;border-radius:50%;overflow:hidden;margin:4px auto 8px;border:1px solid #c7b08b}
+
+
+.oral-keyword{display:flex;align-items:center;justify-content:center;gap:10px;white-space:normal;flex-wrap:wrap;min-width:0;background:var(--scene-ink);border-color:var(--scene-ink);padding:10px 17px}
+.oral-keyword b{font:700 clamp(21px,2.5vw,30px)/1.3 var(--serif)}
+.oral-keyword span{font-size:16px}
+.prelisten{padding:13px 17px;background:#e7eee0;border-left:4px solid #789b7f;border-radius:9px;margin:0 0 15px}
+.prelisten b{color:#385844;font-size:19px}
+.prelisten p{margin:5px 0;font-size:23px;line-height:1.6}
+.review-oral-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:14px}
+.review-oral-card{background:#f7ecd8;border:1px solid #cdb58b;border-radius:11px;padding:16px;min-width:0}
+.review-oral-card h4{color:#315748;margin:0 0 8px;font-size:23px}
+.review-oral-card p{font-size:21px;line-height:1.55}
+.oral-vocab{color:#8c583d;font-size:17px;margin:12px 0}
+@media(max-width:750px){.oral-situation{grid-template-columns:minmax(0,1fr);padding:16px;gap:18px}.oral-frame{max-width:360px}.oral-question-line p{font-size:25px}.oral-vi{font-size:18px}.oral-topic-vi{margin-bottom:15px}.oral-photo{width:min(100%,210px)}}
+
+/* Images are standard HTML elements; work with local files and offline.
+   The title stays readable even if an image fails to load. */
+.lesson-banner{overflow:hidden;isolation:isolate;background:#315748}
+.lesson-banner .banner-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 45%;z-index:0;display:block}
+.lesson-banner .banner-title{z-index:1;background:linear-gradient(90deg,#173829ba,#142d2399,#173829ba)}
+.oral-frame .oral-photo{display:block;overflow:hidden;aspect-ratio:3/4;border-radius:50%;background:#c8af8c}
+.oral-frame .oral-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+
+.audio-pending{background:#f7edd9;border:1px solid #cdb58b;border-radius:10px;padding:15px;margin:12px 0 20px;color:#644835}
+.audio-pending b{font-size:20px;color:#80503a}
+.audio-pending p{font-size:16px;line-height:1.5;margin:7px 0}
+.audio-pick{display:inline-flex;align-items:center;justify-content:center;position:relative;background:#315748;border-radius:7px;color:#fff;padding:9px 13px;cursor:pointer;margin:7px 7px 7px 0}
+.audio-pick input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%}
+.audio-pending audio:not([hidden]){display:block;width:100%;margin:10px 0}
+.audio-pending button{margin-right:8px}
+.table-wrap .compare{table-layout:fixed;width:100%;border-collapse:separate;border-spacing:0;border:1px solid #bead89;border-radius:12px;overflow:hidden}
+.table-wrap .compare th,.table-wrap .compare td{padding:14px 15px;border-bottom:1px solid #d5c5a6;line-height:1.6;text-align:left;overflow-wrap:anywhere;font-size:clamp(16px,1.6vw,21px)}
+.table-wrap .compare th:first-child,.table-wrap .compare td:first-child{width:22%;font-weight:700;color:#765332;background:#f6ead3}
+.table-wrap .compare th:nth-child(2){background:#365b49;color:#fff}
+.table-wrap .compare th:nth-child(3){background:#a35c45;color:#fff}
+.table-wrap .compare td:nth-child(2){background:#eaf0e3}
+.table-wrap .compare td:nth-child(3){background:#f9e8dd}
+@media(max-width:600px){.table-wrap .compare th,.table-wrap .compare td{padding:9px 6px;font-size:15px}.table-wrap .compare th:first-child,.table-wrap .compare td:first-child{width:22%}}
+
+.original-audio{background:#e8efe3;border:1px solid #b0c4aa;border-radius:11px;padding:14px 17px;margin:12px 0 18px}
+.original-audio h4{margin:0 0 10px;color:#315748}
+.original-audio audio{display:block;width:100%;height:50px}
+
+.related-vocab{border:1px solid #cdb48b;border-radius:9px;background:#f6ead4;padding:10px 14px;margin:12px 0;color:#315748}
+.related-vocab b{font-size:25px}
+.text-body .dialogue{grid-template-columns:5.5em minmax(0,1fr)}
+@media(max-width:700px){.text-body .dialogue{display:block}}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/hanzi-writer@3.7/dist/hanzi-writer.min.js" async></script>
+
+
+</head>
+<body>
+<header class="lesson-banner"><img class="banner-photo" src="images/banner.jpg" alt="中式庭院"><div class="banner-title"><span>HSK 4 · 第十课</span><h1>幸福的标准</h1><p>Tiêu chuẩn của hạnh phúc</p></div></header>
+<nav aria-label="课程目录"><div id="nav" class="nav-inner"></div><a class="nav-home" href="../index.html">← 返回首页 · Trang chủ</a></nav>
+<main id="main" tabindex="-1"></main>
+<footer>HSK 4 · 幸福的标准 · 教材原版录音</footer>
+<dialog id="modal" aria-labelledby="modalTitle"><div id="modalContent"></div></dialog>
+<aside id="readingPopup" hidden aria-label="Tra từ vựng"><div class="pop-row"><div><div id="popHan"></div><div id="popPy"></div></div><button id="popClose" aria-label="Đóng">×</button></div><div id="popPos"></div><div id="popVi"></div><button id="popSpeak" class="listen">🔊 听</button></aside><script>
+const SCENE13=["images/family.jpg","images/work.jpg"];
+const ASSET_IMG=["","images/warm-1.jpg","images/warm-2.jpg","images/warm-3.jpg","images/warm-4.jpg","images/warm-5.jpg","images/warm-6.jpg"];
+const ASSET_AUDIO=["","audio/10-1.mp3","audio/10-2.mp3","audio/10-3.mp3","audio/10-4.mp3","audio/10-5.mp3"];
+const lessons=[{"title":"孙月和王静聊王静的生活情况","intro":"你平时怎么照顾家人？","vocab":[["礼拜天","lǐbàitiān","danh từ","chủ nhật","礼拜天你一般做什么？","我们礼拜天去公园吧。","她礼拜天不用上班。"],["空儿","kòngr","danh từ","thời gian rảnh","你什么时候有空儿？","有空儿来我家玩吧。","我今天没空儿。"],["母亲","mǔqīn","danh từ","mẹ","你的母亲喜欢做什么？","我的母亲是一位老师。","她每天照顾母亲。"],["不过","búguò","liên từ","tuy nhiên, nhưng","你喜欢运动吗？不过，你每天有时间吗？","我想去，不过今天没空儿。","这件衣服很好看，不过有点儿贵。"],["永远","yǒngyuǎn","phó từ","mãi mãi","你希望永远记住什么？","我永远不会忘记你。","希望你永远快乐。"],["方向","fāngxiàng","danh từ","phương hướng","你未来的努力方向是什么？","我们找到了努力的方向。","他朝学校的方向走去。"]],"text":"孙月：礼拜天有空儿吗？陪我去逛街怎么样？我想去给丈夫买个生日礼物。\n王静：我可能去不了，最近事情多。\n孙月：你最近是不是工作特别忙？\n王静：我现在上有老，下有小。除了工作以外，家里还有母亲和儿子需要照顾。\n孙月：真是辛苦啊！你最近脸色不太好，是不是哪儿不舒服？要注意身体啊。\n王静：没事儿，谢谢！不过现在我很幸福，因为在母亲面前我可以做一个永远长不大的孩子；在孩子面前我又是个能照顾他的母亲，这让我有了努力的方向。","listen":[["孙月想去买什么？",["生日礼物","新书","衣服"],0],["王静为什么可能不能去逛街？",["不喜欢逛街","最近事情多","要去旅游"],1]],"read":[["王静家里有哪些人需要照顾？","母亲和儿子。"],["为什么王静觉得自己很幸福？","在母亲面前她可以做永远长不大的孩子，在孩子面前又是能照顾他的母亲，这让她有了努力的方向。"]],"grammar":{"name":"不过","meaning":"Liên từ chỉ chuyển ý nhẹ; cũng có thể là phó từ nghĩa “chỉ, chẳng qua”.","formula":["A，不过 + B","不过 + 数量／是……"],"examples":["我想去，不过今天没有空儿。","不过现在我很幸福。","我们不过谈了点儿工作方面的问题。"],"practice":[["我想陪你去逛街，________。（不过）","不过我今天有点儿忙"],["这份工作收入不错，________。（不过）","不过压力很大"],["我们________，别的事没谈。（不过）","不过谈了点儿工作方面的问题"]]}},{"title":"高老师和李老师在谈幸福","intro":"你觉得什么样的生活是幸福的？","vocab":[["优秀","yōuxiù","tính từ","xuất sắc","你觉得怎样才算优秀？","她是一名优秀的学生。","他的工作表现很优秀。"],["硕士","shuòshì","danh từ","thạc sĩ","你将来想读硕士吗？","他硕士毕业了。","她正在读硕士。"],["翻译","fānyì","danh từ","phiên dịch viên","你想当翻译吗？","我姐姐是一名翻译。","这次会议需要一名翻译。"],["确实","quèshí","phó từ","quả thực","你觉得学习汉语确实需要练习吗？","这本书确实很好看。","他的汉语确实说得很流利。"],["兴奋","xīngfèn","tính từ","phấn khởi","什么事会让你兴奋？","听到好消息，她很兴奋。","孩子们兴奋得睡不着。"],["拉","lā","động từ","kéo, dắt","你小时候常拉着谁的手？","妈妈拉着孩子的手。","请把椅子拉过来。"]],"text":"高老师：你看人家王老师，刚来这儿工作三年就当了教授，还有个好妻子，真让人羡慕！\n李老师：其实，你在别人眼中也是很幸福的，只是你自己没有发现。\n高老师：是吗？我哪能跟王老师比啊？\n李老师：你有一个漂亮的女儿，还那么优秀，硕士毕业后就当了翻译。\n高老师：我女儿确实不错，记得她刚拿到第一个月工资时，就兴奋地拉着我和她爸俩去商场，给我们买礼物，那时我和她爸心里别提多美了！\n李老师：所以说每个人有每个人的生活，不用羡慕别人。你羡慕别人的时候，他们可能也正在羡慕你呢。","listen":[["高老师的女儿硕士毕业后做什么工作？",["医生","教授","翻译"],2],["李老师认为应该怎样看待别人的生活？",["不必羡慕别人","一定要和别人比较","只关注工资"],0]],"read":[["高老师女儿拿到第一个月工资后做了什么？","兴奋地拉着父母去商场，给他们买礼物。"],["李老师为什么说不用羡慕别人？","每个人有每个人的生活，你羡慕别人时，他们也可能羡慕你。"]],"grammar":{"name":"确实","meaning":"Phó từ xác nhận một sự thật, nhấn mạnh “quả thực”.","formula":["主语 + 确实 + 谓语","确实，+ 句子"],"examples":["我女儿确实不错。","这本书确实很有意思。","他确实是一位优秀的老师。"],"practice":[["这部电影________。（确实）","确实很好看"],["他的汉语________。（确实）","确实说得很流利"],["我试过这个方法，________。（确实）","确实很有效"]]}},{"title":"小雨和小夏聊找工作的事情","intro":"选择职业时，你最看重什么？","vocab":[["建议","jiànyì","danh từ","lời khuyên","你有什么学习建议？","谢谢你的建议。","我想听听老师的建议。"],["职业","zhíyè","danh từ","nghề nghiệp","你喜欢什么职业？","医生是我喜欢的职业。","选择职业时要考虑兴趣。"],["关键","guānjiàn","danh từ","mấu chốt","学习汉语的关键是什么？","兴趣是成功的关键。","解决问题的关键是方法。"],["将来","jiānglái","danh từ","tương lai","你将来打算做什么？","我将来想当老师。","希望将来有机会去中国。"],["发展","fāzhǎn","động từ","phát triển","你希望自己的职业怎样发展？","这家公司发展得很快。","我们要不断发展自己的能力。"],["躺","tǎng","động từ","nằm","你累了喜欢躺在哪儿？","他躺在沙发上看书。","我想躺一会儿。"],["困","kùn","tính từ","buồn ngủ","你什么时候容易困？","我太困了，想睡觉。","昨天没休息好，今天很困。"]],"text":"小雨：时间过得真快，马上就要毕业了。毕业后你打算做什么？\n小夏：我还没想好呢，正想听听你的建议。你觉得在选择职业时，收入重要吗？\n小雨：在我看来，赚钱多少不是最重要的，兴趣才是关键。只有做自己喜欢的事，才会觉得幸福，将来也会有更好的发展。\n小夏：我也这么想。如果我带着热情去做自己喜欢的工作，就不会感到累。不过，现在什么东西都那么贵，生活压力太大了，没有钱也不会过得幸福啊！\n小雨：幸福其实很简单，它不是只要有钱就能买到的。我觉得工作结束回家后，洗个热水澡，然后躺在床上看看书、听听音乐，困了睡睡觉，就很幸福。\n小夏：你说的也对。如果能找到一份自己既感兴趣，收入又不错的工作，那就最好了。","listen":[["小雨认为选择职业的关键是什么？",["收入","兴趣","地点"],1],["小夏最希望找到什么样的工作？",["离家远的工作","既感兴趣，收入又不错的工作","最轻松的工作"],1]],"read":[["小雨觉得为什么兴趣很重要？","做自己喜欢的事才会觉得幸福，将来也会有更好的发展。"],["小雨认为什么样的生活很幸福？","下班回家洗澡、躺在床上看书、听音乐，困了就睡觉。"]],"grammar":{"name":"在……看来","meaning":"Nêu góc nhìn hoặc quan điểm của ai.","formula":["在 + 人 + 看来，+ 观点"],"examples":["在我看来，兴趣才是关键。","在老师看来，方法很重要。","在她看来，家人比金钱更重要。"],"practice":[["________，健康比金钱重要。（在……看来）","在我看来"],["在父母看来，________。","孩子快乐最重要"],["________，选择职业要考虑兴趣。（在……看来）","在小雨看来"]]}},{"title":"金钱与幸福","intro":"你认为有钱就一定幸福吗？","vocab":[["经济","jīngjì","danh từ","kinh tế","你对经济新闻感兴趣吗？","这个城市的经济发展很快。","他们家的经济条件不错。"],["条件","tiáojiàn","danh từ","điều kiện","你选择工作时看重什么条件？","这里的学习条件很好。","他的工作条件不错。"],["富","fù","tính từ","giàu","你觉得富人一定幸福吗？","他虽然很富，却不快乐。","那个地方的人越来越富。"],["穷","qióng","tính từ","nghèo","穷人也能过得幸福吗？","他小时候家里很穷。","他们虽然穷，但是很快乐。"],["等","děng","trợ từ","vân vân","你喜欢苹果、香蕉等水果吗？","我买了书、笔、橡皮等学习用品。","这里有茶、咖啡等饮料。"],["由于","yóuyú","liên từ","do, bởi vì","由于下雨，你会改变计划吗？","由于天气不好，比赛取消了。","由于身体不舒服，他没来上课。"]],"text":"有的人希望穿得再好一些，房子再大一些，认为经济条件越好人就越幸福。其实有很多富人过得并不愉快，而有些穷人却过得很快乐。有钱不一定幸福，因为很多东西都是不能用钱买到的，例如时间、感情、生活经历等。但是，从另外一个方面看，如果没钱，也很难过得幸福。当你生病了，如果由于缺钱而不能及时去看医生，你的健康都很难得到保证，就更别说幸福了。","listen":[["课文认为富人一定快乐吗？",["不一定","一定","没有提到"],0],["哪些东西不能用钱买到？",["房子","衣服","时间、感情、生活经历"],2]],"read":[["为什么有钱不一定幸福？","很多东西不能用钱买到，比如时间、感情和生活经历。"],["为什么没有钱也很难幸福？","比如生病时缺钱不能及时看医生，健康就难以得到保证。"]],"grammar":{"name":"由于","meaning":"Nêu nguyên nhân, thường trong văn viết; có thể kết hợp 因此 hoặc 而.","formula":["由于 + 原因，+ 结果","由于 + 原因 + 而 + 结果"],"examples":["由于天气不好，比赛取消了。","由于工作太忙，他没时间休息。","由于缺钱而不能及时去看医生。"],"practice":[["________，我们没能去旅游。（由于）","由于天气不好"],["由于身体不舒服，________。","她今天没来上课"],["________，他没赶上火车。（由于）","由于起床太晚"]]}},{"title":"幸福的标准","intro":"你对幸福有什么理解？","vocab":[["比如","bǐrú","động từ","ví dụ như","你喜欢哪些运动，比如游泳？","我喜欢很多水果，比如苹果和香蕉。","有些东西不能用钱买到，比如时间。"],["橡皮","xiàngpí","danh từ","cục tẩy","你的橡皮是什么颜色的？","请借我一块橡皮。","书包里有铅笔和橡皮。"],["糖","táng","danh từ","kẹo, đường","你小时候喜欢吃糖吗？","他送给我一块糖。","咖啡里不用放糖。"],["低","dī","tính từ","thấp","你觉得这里的价格低吗？","今天气温很低。","这家店的价格很低。"],["答案","dá'àn","danh từ","đáp án","这道题的答案是什么？","我终于找到了答案。","每个人的答案都不一样。"]],"text":"什么是幸福？有的人认为，工资高、能赚钱就是幸福；有的人认为，心情放松、身体健康才是幸福；也有人认为，能帮助别人就是一种幸福。还有人说，小时候幸福是一件东西，比如一块橡皮、一块糖，得到了就很幸福；长大后幸福是一种态度，生活的态度决定了我们幸福感的高低。那怎样才算是真正的幸福？其实，幸福并没有一个标准答案，每个人对幸福都有不同的理解。不管你认为幸福是什么，只要你用心去找，就一定能发现它。","listen":[["小时候幸福可能是什么？",["一块橡皮、一块糖","高工资","标准答案"],0],["幸福有没有一个标准答案？",["有","没有","只有一个"],1]],"read":[["长大后，幸福是什么？","一种态度，生活的态度决定幸福感的高低。"],["怎样才能发现幸福？","只要用心去找，就一定能发现它。"]],"grammar":{"name":"比如","meaning":"Dùng để đưa ra ví dụ cụ thể minh họa cho ý vừa nói.","formula":["概括 + ，比如 + 例子"],"examples":["小时候幸福是一件东西，比如一块橡皮、一块糖。","我有很多爱好，比如阅读和游泳。","很多东西不能用钱买到，比如时间和感情。"],"practice":[["我喜欢很多水果，________。（比如）","比如苹果和香蕉"],["她喜欢运动，________。（比如）","比如跑步和游泳"],["我们可以用很多方法学汉语，________。（比如）","比如看中文电影"]]}}];
+const comparison={"rows":[["共同点","Đều chuyển ý, biểu thị tương phản.","Đều chuyển ý, biểu thị tương phản."],["语气","Thường chuyển ý nhẹ, bổ sung hạn chế.","Sắc thái tương phản thường rõ hơn."],["语体","Thường gặp trong khẩu ngữ.","Dùng cả văn nói và văn viết."],["结构","A，不过B。","虽然A，但是B。"],["副词用法","Có thể mang nghĩa “chỉ, chẳng qua”: 不过几分钟。","Không có cách dùng này."],["例句","我想去，不过今天没空儿。","虽然很累，但是我很开心。"]],"examples":["这件衣服很好看，不过有点儿贵。","虽然他不富，但是他很快乐。"],"practice":[["我本来想当律师，____后来发现自己对新闻更感兴趣。",["不过","但是","两者都可以"],"两者都可以"],["这本书____二十块钱。",["不过","但是","两者都可以"],"不过"],["哪个词通常用于语气更强的转折？____",["不过","但是"],"但是"]]};
+const reviewGroups=[{"words":["空儿","优秀","方向","永远","确实"],"qs":[["你什么时候有____？","空儿"],["她是一位非常____的老师。","优秀"],["我找到了努力的____。","方向"],["我____不会忘记这件事。","永远"],["这个办法____有效。","确实"]]},{"words":["兴奋","职业","关键","躺","困"],"qs":[["听到好消息，他很____。","兴奋"],["她将来想选择什么____？","职业"],["兴趣是学习的____。","关键"],["我想____在沙发上休息。","躺"],["昨天没睡好，今天很____。","困"]]},{"words":["由于","条件","比如","答案","低"],"qs":[["____下雨，活动取消了。","由于"],["这里的学习____很好。","条件"],["我喜欢很多运动，____游泳。","比如"],["这道题没有标准____。","答案"],["这家店的价格很____。","低"]]}];
+const reviewQuiz=[{"q":"王静为什么可能不能去逛街？","options":["不喜欢逛街","最近事情多","要去旅游"],"ans":1},{"q":"李老师认为应该怎样看待别人的生活？","options":["不必羡慕别人","一定要和别人比较","只关注工资"],"ans":0},{"q":"小夏最希望找到什么样的工作？","options":["离家远的工作","既感兴趣，收入又不错的工作","最轻松的工作"],"ans":1},{"q":"哪些东西不能用钱买到？","options":["房子","衣服","时间、感情、生活经历"],"ans":2},{"q":"幸福有没有一个标准答案？","options":["有","没有","只有一个"],"ans":1}];
+const $=s=>document.querySelector(s);
+const $$=s=>Array.from(document.querySelectorAll(s));
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const cn='一二三四五';
+const sceneVI=["Cuộc sống của Vương Tĩnh","Trò chuyện về hạnh phúc","Chọn nghề nghiệp","Tiền bạc và hạnh phúc","Tiêu chuẩn hạnh phúc"];
+const oralQs=["你平时怎么照顾家人？","你觉得什么样的生活是幸福的？","选择职业时，你最看重什么？","你认为有钱就一定幸福吗？","你对幸福有什么理解？"];
+const names=['热身',...lessons.map((_,i)=>'课文'+cn[i]),'综合练习'];
+const pageTitle=(title,sub='')=>'<div class="page-title"><h2>'+esc(title)+(title.startsWith('课文')?' · Bài khóa '+(cn.indexOf(title.slice(-1))+1):'')+'</h2>'+(sub?'<p>'+esc(sub)+'</p>':'')+'</div>';
+const section=(title,body)=>'<section><h3>'+esc(title)+'</h3>'+body+'</section>';
+const speakBtn=s=>'<button type="button" class="listen" data-say="'+esc(s)+'" aria-label="朗读">🔊 Nghe</button>';
+const highlight=(s,words)=>{const set=words.filter(Boolean).sort((a,b)=>b.length-a.length);if(!set.length)return esc(s);const re=new RegExp(set.map(w=>w.replace(/[.*+?^$${}()|[\]\\]/g,'\\$&')).join('|'),'g');let out='',last=0;for(const m of s.matchAll(re)){out+=esc(s.slice(last,m.index))+'<span class="highlight">'+esc(m[0])+'</span>';last=m.index+m[0].length}return out+esc(s.slice(last))};
+const ref=a=>'<details><summary>参考答案</summary><div class="reference">'+esc(a)+'</div></details>';
+const inputQ=(q,a,i)=>'<div class="openq"><p>'+ (i+1)+'. '+esc(q)+'</p><textarea rows="1" aria-label="'+esc(q)+'" placeholder="回答"></textarea>'+(a?ref(a):'')+'</div>';
+function grammarQ(q,a,i){return '<div class="openq"><div>'+ (i+1)+'. '+esc(q).replace('________','<input class="inline" type="text" aria-label="第'+(i+1)+'题" placeholder="填写">')+'</div>'+ref(a)+'</div>'}
+function selectQ(q,opts,a,i){let field='<select data-answer="'+esc(a)+'" aria-label="第'+(i+1)+'题"><option value="">请选择</option>'+opts.map(o=>'<option value="'+esc(o)+'">'+esc(o)+'</option>').join('')+'</select>';return '<div class="openq">'+(i+1)+'. '+esc(q).replace('____',field)+'</div>'}
+const dragBank=(words,pys=[])=>'<div class="wordbank drag-bank">'+words.map((w,i)=>'<button type="button" class="drag-token" draggable="true" data-drag-word="'+esc(w)+'" aria-pressed="false">'+esc(w)+(pys[i]?'<small>'+esc(pys[i])+'</small>':'')+'</button>').join('')+'</div>';
+const dragSlot=(answer,label)=>'<button type="button" class="drop-slot" data-drop-answer="'+esc(answer)+'" data-value="" draggable="false" aria-label="'+esc(label)+'"></button>';
+function dragQ(q,a,i){return '<div class="openq drag-q">'+(i+1)+'. '+esc(q).replace('____',dragSlot(a,'第'+(i+1)+'题'))+'</div>'}
+const controls=()=>'<div class="actions"><button class="primary" data-check>检查</button><button data-reset>重来</button></div><p class="feedback" aria-live="polite"></p>';
+const warmWords=["兴奋","拉","翻译","困","硕士","躺"];
+const warmPy=["xīngfèn","lā","fānyì","kùn","shuòshì","tǎng"];
+const warmAnswers=["硕士","翻译","躺","拉","困","兴奋"];
+const img=(i,cls='')=>'<button class="photo-button '+cls+'" data-zoom="'+i+'" aria-label="放大图片 '+i+'"><img src="'+ASSET_IMG[i]+'" alt="图片 '+i+'" loading="lazy">'+(i<=6?'<span class="letter">'+String.fromCharCode(64+i)+'</span>':'')+'</button>';
+const warmScenes=[{"title":"家人的陪伴","vi":"Sự đồng hành của gia đình","caption":"一家人在一起","captionVi":"Gia đình bên nhau","word":"幸福","py":"xìngfú","q":[["你认为什么是幸福？","Bạn cho rằng hạnh phúc là gì?"],["和家人在一起，你觉得幸福吗？","Ở bên gia đình, bạn có cảm thấy hạnh phúc không?"]],"alt":"一家人一起吃饭"},{"title":"理想的生活","vi":"Cuộc sống lý tưởng","caption":"做自己喜欢的事","captionVi":"Làm điều mình yêu thích","word":"职业","py":"zhíyè","q":[["现在你感到幸福吗？","Hiện tại bạn có cảm thấy hạnh phúc không?"],["什么会影响你的幸福感？","Điều gì ảnh hưởng đến cảm giác hạnh phúc của bạn?"]],"alt":"年轻人开心地工作"}];
+function warmSceneCard(g,i){return '<article class="oral-situation scene-'+i+'"><div class="oral-copy"><div class="oral-tag">情景'+cn[i]+' · Tình huống 0'+(i+1)+'</div><h4>'+esc(g.title)+'</h4><p class="oral-topic-vi">'+esc(g.vi)+'</p>'+g.q.map((q,j)=>'<div class="oral-question"><div class="oral-step">0'+(j+1)+' · '+(j?'再问':'你问')+'</div><div class="oral-question-line"><p>'+esc(q[0])+'</p><button type="button" class="oral-listen" data-say="'+esc(q[0])+'" aria-label="朗读问题">▶ 听</button></div><p class="oral-vi">'+esc(q[1])+'</p></div>').join('')+'</div><div class="oral-frame"><div class="oral-caption">'+esc(g.caption)+'</div><p class="oral-caption-vi">'+esc(g.captionVi)+'</p><div class="oral-photo"><img src="'+SCENE13[i]+'" alt="'+esc(g.alt)+'" loading="eager"></div><button type="button" class="oral-keyword" data-say="'+esc(g.word)+'"><b>'+esc(g.word)+'</b><span>'+esc(g.py)+'</span></button></div></article>'}
+
+function warm(){return pageTitle('热身')+section('热身一 · 看图选词','<div class="check-group" id="warmGroup" data-drag-group="warm"><div class="warm-top"><span id="warmCount">Đã ghép: 0/6</span><div><button class="primary" data-check>✓ 检查 · Kiểm tra</button> <button data-reset>↻ Làm lại</button></div></div>'+'<div class="warm-grid">'+warmAnswers.slice(0,3).map((w,i)=>'<div class="warm-item">'+img(i+1)+dragSlot(w,'图片 '+String.fromCharCode(65+i))+'</div>').join('')+'</div>'+dragBank(warmWords,warmPy)+'<div class="warm-grid">'+warmAnswers.slice(3).map((w,i)=>'<div class="warm-item">'+img(i+4)+dragSlot(w,'图片 '+String.fromCharCode(68+i))+'</div>').join('')+'</div><p class="feedback" aria-live="polite"></p></div>') +section('热身二 · 看图说话','<div class="oral-scenes">'+warmScenes.map(warmSceneCard).join('')+'</div>')}
+const cnSpeak=t=>'<button type="button" class="listen" data-say="'+esc(t)+'" aria-label="朗读">🔊 听</button>';
+function vocabGrid(L,i){return '<div class="vocab-grid">'+L.vocab.map((v,j)=>'<article class="word"><button class="word-open" data-vocab="'+i+':'+j+'" aria-haspopup="dialog"><span class="han">'+esc(v[0])+'</span><span class="py">'+esc(v[1])+'</span></button>'+cnSpeak(v[0])+'</article>').join('')+'</div>'}
+function listening(L,i){return '<div class="listening" data-lesson="'+i+'"><div class="prelisten"><b>听前想一想</b><p>'+esc(L.intro)+' '+cnSpeak(L.intro)+'</p></div><div class="original-audio"><h4>教材原版录音</h4><audio controls preload="metadata" src="'+ASSET_AUDIO[i+1]+'" aria-label="课文'+cn[i]+'原版录音"></audio></div>'+L.listen.map((q,j)=>'<div class="question" data-correct="'+q[2]+'"><div class="qtext">'+(j+1)+'. '+esc(q[0])+'</div><div class="options">'+q[1].map((v,k)=>'<label class="option"><input type="radio" name="l'+i+'q'+j+'" value="'+k+'">'+String.fromCharCode(65+k)+'. '+esc(v)+'</label>').join('')+'</div></div>').join('')+'<div class="actions"><button class="primary" data-listen-check="'+i+'">提交答案</button><button data-listen-reset="'+i+'">重来</button></div><p class="feedback" aria-live="polite"></p></div>'}
+// Segmentation is specific to the five supplied passages. Suffixes after ~ distinguish contextual readings.
+const readingSegments=["礼拜天 有空儿 吗 ？ 陪 我 去 逛街 怎么样 ？ 我 想 去 给 丈夫 买 个 生日 礼物 。\n我 可能 去 不 了 ， 最近 事情 多 。\n你 最近 是 不是 工作 特别 忙 ？\n我 现在 上有老 ， 下有小 。 除了 工作 以外 ， 家里 还 有 母亲 和 儿子 需要 照顾 。\n真 是 辛苦 啊 ！ 你 最近 脸色 不太 好 ， 是 不是 哪儿 不 舒服 ？ 要 注意 身体 啊 。\n没事儿 ， 谢谢 ！ 不过 现在 我 很 幸福 ， 因为 在 母亲 面前 我 可以 做 一个 永远 长不大 的 孩子 ； 在 孩子 面前 我 又 是 个 能 照顾 他 的 母亲 ， 这 让 我 有 了 努力 的 方向 。","你 看 人家 王老师 ， 刚 来 这儿 工作 三 年 就 当 了 教授 ， 还 有 个 好 妻子 ， 真 让 人 羡慕 ！\n其实 ， 你 在 别人 眼中 也 是 很 幸福 的 ， 只是 你 自己 没有 发现 。\n是 吗 ？ 我 哪能 跟 王老师 比 啊 ？\n你 有 一个 漂亮 的 女儿 ， 还 那么 优秀 ， 硕士 毕业 后 就 当 了 翻译 。\n我 女儿 确实 不错 ， 记得 她 刚 拿到 第一个 月 工资 时 ， 就 兴奋 地 拉 着 我 和 她 爸 俩 去 商场 ， 给 我们 买 礼物 ， 那 时 我 和 她 爸 心里 别提 多 美 了 ！\n所以 说 每个人 有 每个人 的 生活 ， 不用 羡慕 别人 。 你 羡慕 别人 的 时候 ， 他们 可能 也 正在 羡慕 你 呢 。","时间 过 得 真 快 ， 马上 就 要 毕业 了 。 毕业 后 你 打算 做 什么 ？\n我 还 没 想 好 呢 ， 正 想 听听 你 的 建议 。 你 觉得 在 选择 职业 时 ， 收入 重要 吗 ？\n在 我 看来 ， 赚钱 多少 不是 最 重要 的 ， 兴趣 才 是 关键 。 只有 做 自己 喜欢 的 事 ， 才 会 觉得 幸福 ， 将来 也 会 有 更 好 的 发展 。\n我 也 这么 想 。 如果 我 带着 热情 去 做 自己 喜欢 的 工作 ， 就 不 会 感到 累 。 不过 ， 现在 什么 东西 都 那么 贵 ， 生活 压力 太 大 了 ， 没有 钱 也 不 会 过 得 幸福 啊 ！\n幸福 其实 很 简单 ， 它 不是 只要 有 钱 就 能 买到 的 。 我 觉得 工作 结束 回家 后 ， 洗 个 热水澡 ， 然后 躺 在 床 上 看看书 、 听听 音乐 ， 困 了 睡睡觉 ， 就 很 幸福 。\n你 说 的 也 对 。 如果 能 找到 一 份 自己 既 感兴趣 ， 收入 又 不错 的 工作 ， 那 就 最好 了 。","有的 人 希望 穿得 再 好 一些 ， 房子 再 大 一些 ， 认为 经济 条件 越 好 人 就 越 幸福 。 其实 有 很多 富人 过 得 并不 愉快 ， 而 有些 穷人 却 过 得 很 快乐 。 有 钱 不一定 幸福 ， 因为 很多 东西 都 是 不能 用 钱 买到 的 ， 例如 时间 、 感情 、 生活 经历 等 。 但是 ， 从 另外 一个 方面 看 ， 如果 没 钱 ， 也 很 难 过 得 幸福 。 当 你 生病 了 ， 如果 由于 缺钱 而 不能 及时 去 看 医生 ， 你 的 健康 都 很 难 得到 保证 ， 就 更 别说 幸福 了 。","什么 是 幸福 ？ 有的 人 认为 ， 工资 高 、 能 赚钱 就 是 幸福 ； 有的 人 认为 ， 心情 放松 、 身体 健康 才 是 幸福 ； 也 有 人 认为 ， 能 帮助 别人 就 是 一 种 幸福 。 还 有 人 说 ， 小时候 幸福 是 一 件 东西 ， 比如 一 块 橡皮 、 一 块 糖 ， 得到 了 就 很 幸福 ； 长大 后 幸福 是 一 种 态度 ， 生活 的 态度 决定 了 我们 幸福感 的 高低 。 那 怎样 才 算 是 真正 的 幸福 ？ 其实 ， 幸福 并没有 一个 标准 答案 ， 每个人 对 幸福 都 有 不同 的 理解 。 不管 你 认为 幸福 是 什么 ， 只要 你 用心 去 找 ， 就 一定 能 发现 它 。"];
+const readingDict=new Map(Object.entries({"一":["一","yī","số từ","một"],"一个":["一个","yí ge","số lượng","một cái"],"一些":["一些","yìxiē","số lượng","một số"],"一定":["一定","yídìng","phó từ","nhất định"],"丈夫":["丈夫","zhàngfu","danh từ","chồng"],"三":["三","sān","số từ","ba"],"上":["上","shàng","động từ","đi (trong 上厕所)"],"上有老":["上有老","shàng yǒu lǎo","cụm từ","trên có cha mẹ già"],"下有小":["下有小","xià yǒu xiǎo","cụm từ","dưới có con nhỏ"],"不":["不","bù","phó từ","không"],"不一定":["不一定","bù yídìng","cụm từ","không nhất định"],"不同":["不同","bùtóng","tính từ","khác nhau"],"不太":["不太","bú tài","phó từ","không lắm"],"不是":["不是","búshì","cụm từ","không phải"],"不用":["不用","búyòng","phó từ","không cần"],"不管":["不管","bùguǎn","liên từ","bất kể"],"不能":["不能","bùnéng","động từ năng nguyện","không thể"],"不过":["不过","búguò","liên từ","tuy nhiên"],"不错":["不错","búcuò","tính từ","khá tốt"],"东西":["东西","dōngxi","danh từ","đồ vật"],"个":["个","ge","lượng từ","cái"],"也":["也","yě","phó từ","cũng"],"买":["买","mǎi","động từ","mua"],"买到":["买到","mǎidào","động từ","mua được"],"了":["了","le","trợ từ","biểu thị hoàn thành hoặc thay đổi trạng thái"],"事":["事","shì","danh từ","việc"],"事情":["事情","shìqing","danh từ","sự việc, việc"],"人":["人","rén","danh từ","người, con người"],"人家":["人家","rénjia","đại từ","người ta"],"什么":["什么","shénme","đại từ nghi vấn","cái gì"],"从":["从","cóng","giới từ","từ"],"他":["他","tā","đại từ","anh ấy, cậu ấy"],"他们":["他们","tāmen","đại từ","họ"],"以外":["以外","yǐwài","danh từ","ngoài"],"件":["件","jiàn","lượng từ","cái, việc"],"份":["份","fèn","lượng từ","phần, công việc"],"优秀":["优秀","yōuxiù","tính từ","xuất sắc"],"会":["会","huì","động từ năng nguyện","biết, có thể, sẽ"],"但是":["但是","dànshì","liên từ","nhưng"],"你":["你","nǐ","đại từ","bạn, anh, chị"],"例如":["例如","lìrú","động từ","ví dụ như"],"保证":["保证","bǎozhèng","động từ","bảo đảm"],"俩":["俩","liǎ","số từ","hai người"],"做":["做","zuò","động từ","làm"],"健康":["健康","jiànkāng","tính từ","khỏe mạnh"],"儿子":["儿子","érzi","danh từ","con trai"],"关键":["关键","guānjiàn","danh từ","mấu chốt"],"兴奋":["兴奋","xīngfèn","tính từ","phấn khởi"],"兴趣":["兴趣","xìngqù","danh từ","hứng thú"],"其实":["其实","qíshí","phó từ","thật ra"],"再":["再","zài","phó từ","lại, sau đó, dù hơn nữa"],"决定":["决定","juédìng","động từ","quyết định"],"刚":["刚","gāng","phó từ","vừa mới"],"别人":["别人","biérén","đại từ","người khác"],"别提":["别提","biétí","cụm từ","khỏi phải nói"],"别说":["别说","biéshuō","cụm từ","đừng nói đến"],"努力":["努力","nǔlì","động từ","nỗ lực"],"医生":["医生","yīshēng","danh từ","bác sĩ"],"却":["却","què","phó từ","thế nhưng"],"压力":["压力","yālì","danh từ","áp lực"],"去":["去","qù","động từ","đi"],"又":["又","yòu","phó từ","lại"],"及时":["及时","jíshí","phó từ/tính từ","kịp thời"],"发展":["发展","fāzhǎn","động từ","phát triển"],"发现":["发现","fāxiàn","động từ/danh từ","phát hiện"],"另外":["另外","lìngwài","liên từ","ngoài ra"],"只是":["只是","zhǐshì","liên từ","chỉ là"],"只有":["只有","zhǐyǒu","liên từ","chỉ khi"],"只要":["只要","zhǐyào","liên từ","chỉ cần"],"可以":["可以","kěyǐ","động từ năng nguyện","có thể"],"可能":["可能","kěnéng","phó từ / động từ năng nguyện","có thể, có khả năng"],"后":["后","hòu","danh từ","sau"],"吗":["吗","ma","trợ từ","trợ từ nghi vấn"],"听听":["听听","tīngting","động từ","nghe thử"],"呢":["呢","ne","trợ từ","trợ từ cuối câu"],"和":["和","hé","liên từ / giới từ","và, với"],"哪儿":["哪儿","nǎr","đại từ nghi vấn","ở đâu"],"哪能":["哪能","nǎ néng","cụm từ","sao có thể"],"商场":["商场","shāngchǎng","danh từ","trung tâm thương mại"],"啊":["啊","a","trợ từ","à, nhé"],"喜欢":["喜欢","xǐhuan","động từ","thích"],"回家":["回家","huíjiā","động từ","về nhà"],"因为":["因为","yīnwèi","liên từ","bởi vì"],"困":["困","kùn","tính từ","buồn ngủ"],"在":["在","zài","giới từ / động từ","ở, trong, vào"],"地":["地","de","trợ từ","trợ từ trạng ngữ"],"块":["块","kuài","lượng từ","miếng, viên"],"多":["多","duō","tính từ / phó từ","nhiều"],"多少":["多少","duōshao","đại từ","bao nhiêu"],"大":["大","dà","tính từ","lớn"],"太":["太","tài","phó từ","quá"],"女儿":["女儿","nǚ'ér","danh từ","con gái"],"她":["她","tā","đại từ","cô ấy"],"好":["好","hǎo","tính từ / bổ ngữ","tốt, giỏi; xong, ổn"],"如果":["如果","rúguǒ","liên từ","nếu"],"妻子":["妻子","qīzi","danh từ","vợ"],"孙月":["孙月","Sūn Yuè","tên riêng","Tôn Nguyệt"],"孩子":["孩子","háizi","danh từ","trẻ con"],"它":["它","tā","đại từ","nó"],"家里":["家里","jiālǐ","danh từ","trong nhà"],"富人":["富人","fùrén","danh từ","người giàu"],"对":["对","duì","tính từ / giới từ","đúng; đối với"],"将来":["将来","jiānglái","danh từ","tương lai"],"小夏":["小夏","Xiǎo Xià","danh từ riêng","Tiểu Hạ"],"小时候":["小时候","xiǎoshíhou","danh từ","khi còn nhỏ"],"小雨":["小雨","Xiǎo Yǔ","danh từ riêng","Tiểu Vũ"],"就":["就","jiù","phó từ","thì, liền"],"工作":["工作","gōngzuò","động từ/danh từ","làm việc, công việc"],"工资":["工资","gōngzī","danh từ","tiền lương"],"希望":["希望","xīwàng","động từ","hy vọng, mong muốn"],"带着":["带着","dàizhe","động từ","mang theo"],"帮助":["帮助","bāngzhù","động từ","giúp đỡ"],"年":["年","nián","lượng từ","năm"],"并不":["并不","bìngbù","phó từ","hoàn toàn không"],"并没有":["并没有","bìng méiyǒu","cụm từ","hoàn toàn không có"],"幸福":["幸福","xìngfú","tính từ / danh từ","hạnh phúc"],"幸福感":["幸福感","xìngfúgǎn","danh từ","cảm giác hạnh phúc"],"床":["床","chuáng","danh từ","giường"],"建议":["建议","jiànyì","danh từ","lời khuyên"],"当":["当","dāng","giới từ","khi"],"很":["很","hěn","phó từ","rất"],"很多":["很多","hěnduō","cụm số lượng","rất nhiều"],"得":["得","de","trợ từ","trợ từ bổ ngữ"],"得到":["得到","dédào","động từ","đạt được"],"心情":["心情","xīnqíng","danh từ","tâm trạng"],"心里":["心里","xīnlǐ","danh từ","trong lòng"],"忙":["忙","máng","tính từ","bận"],"快":["快","kuài","tính từ","nhanh"],"快乐":["快乐","kuàilè","tính từ","vui vẻ"],"态度":["态度","tàidu","danh từ","thái độ"],"怎么样":["怎么样","zěnmeyàng","đại từ","thế nào"],"怎样":["怎样","zěnyàng","đại từ","thế nào"],"想":["想","xiǎng","động từ","muốn, nghĩ"],"愉快":["愉快","yúkuài","tính từ","vui vẻ"],"感兴趣":["感兴趣","gǎn xìngqù","cụm động từ","có hứng thú"],"感到":["感到","gǎndào","động từ","cảm thấy"],"感情":["感情","gǎnqíng","danh từ","tình cảm"],"我":["我","wǒ","đại từ","tôi, mình"],"我们":["我们","wǒmen","đại từ","chúng tôi"],"房子":["房子","fángzi","danh từ","nhà"],"所以":["所以","suǒyǐ","liên từ","vì vậy, cho nên"],"才":["才","cái","phó từ","mới"],"打算":["打算","dǎsuàn","động từ","dự định"],"找":["找","zhǎo","động từ","tìm"],"找到":["找到","zhǎodào","động từ","tìm được"],"拉":["拉","lā","động từ","kéo, dắt"],"拿到":["拿到","nádào","động từ","nhận được"],"收入":["收入","shōurù","danh từ","thu nhập"],"放松":["放松","fàngsōng","động từ","thư giãn"],"教授":["教授","jiàoshòu","danh từ","giáo sư"],"方向":["方向","fāngxiàng","danh từ","phương hướng"],"方面":["方面","fāngmiàn","danh từ","phương diện"],"既":["既","jì","liên từ","vừa"],"时":["时","shí","danh từ thời gian","khi, lúc"],"时候":["时候","shíhou","danh từ thời gian","lúc, khi"],"时间":["时间","shíjiān","danh từ","thời gian"],"是":["是","shì","động từ","là; đúng là"],"更":["更","gèng","phó từ","hơn nữa, càng"],"最":["最","zuì","phó từ","nhất"],"最好":["最好","zuìhǎo","tính từ/phó từ","tốt nhất"],"最近":["最近","zuìjìn","danh từ","gần đây"],"月":["月","yuè","danh từ","tháng"],"有":["有","yǒu","động từ","có"],"有些":["有些","yǒuxiē","đại từ","một số"],"有的":["有的","yǒude","đại từ","một số"],"有空儿":["有空儿","yǒu kòngr","cụm từ","có thời gian rảnh"],"李老师":["李老师","Lǐ lǎoshī","danh từ","cô/thầy Lý"],"条件":["条件","tiáojiàn","danh từ","điều kiện"],"来":["来","lái","động từ / từ chỉ mục đích","đến; để làm gì"],"标准":["标准","biāozhǔn","danh từ","tiêu chuẩn"],"橡皮":["橡皮","xiàngpí","danh từ","cục tẩy"],"正":["正","zhèng","phó từ","đang"],"正在":["正在","zhèngzài","phó từ","đang"],"母亲":["母亲","mǔqīn","danh từ","mẹ"],"每个人":["每个人","měi ge rén","cụm từ","mỗi người"],"比":["比","bǐ","động từ","so sánh"],"比如":["比如","bǐrú","động từ","ví dụ như"],"毕业":["毕业","bìyè","động từ","tốt nghiệp"],"永远":["永远","yǒngyuǎn","phó từ","mãi mãi"],"没":["没","méi","phó từ","không, chưa (phủ định sự việc)"],"没事儿":["没事儿","méishìr","cụm từ","không sao"],"没有":["没有","méiyǒu","động từ / phó từ","không có; chưa"],"注意":["注意","zhùyì","động từ","chú ý"],"洗":["洗","xǐ","động từ","giặt, rửa"],"漂亮":["漂亮","piàoliang","tính từ","xinh đẹp"],"热情":["热情","rèqíng","danh từ","nhiệt huyết"],"热水澡":["热水澡","rèshuǐzǎo","danh từ","tắm nước nóng"],"然后":["然后","ránhòu","liên từ","sau đó"],"照顾":["照顾","zhàogù","động từ","chăm sóc"],"爸":["爸","bà","danh từ","bố"],"特别":["特别","tèbié","phó từ/tính từ","đặc biệt"],"王老师":["王老师","Wáng lǎoshī","danh từ","cô/thầy Vương"],"王静":["王静","Wáng Jìng","tên riêng","Vương Tĩnh"],"现在":["现在","xiànzài","danh từ","hiện tại"],"理解":["理解","lǐjiě","động từ","hiểu"],"生日":["生日","shēngrì","danh từ","sinh nhật"],"生活":["生活","shēnghuó","danh từ/động từ","cuộc sống"],"生病":["生病","shēngbìng","động từ","bị bệnh"],"用":["用","yòng","động từ / giới từ","dùng, sử dụng"],"用心":["用心","yòngxīn","động từ/phó từ","để tâm, chú tâm"],"由于":["由于","yóuyú","liên từ","do, bởi vì"],"的":["的","de","trợ từ","chỉ sở hữu hoặc bổ nghĩa cho danh từ"],"看":["看","kàn","động từ","nhìn, xem"],"看来":["看来","kànlái","phó từ","xem ra"],"看看书":["看看书","kànkan shū","cụm động từ","đọc sách một chút"],"真":["真","zhēn","phó từ","thật, thực sự"],"真正":["真正","zhēnzhèng","tính từ","thực sự"],"眼中":["眼中","yǎnzhōng","danh từ","trong mắt"],"着":["着","zhe","trợ từ","đang, duy trì trạng thái"],"睡睡觉":["睡睡觉","shuìshuì jiào","cụm động từ","ngủ một chút"],"硕士":["硕士","shuòshì","danh từ","thạc sĩ"],"确实":["确实","quèshí","phó từ","quả thực"],"礼拜天":["礼拜天","lǐbàitiān","danh từ","chủ nhật"],"礼物":["礼物","lǐwù","danh từ","quà"],"种":["种","zhǒng","lượng từ","loại"],"穷人":["穷人","qióngrén","danh từ","người nghèo"],"穿得":["穿得","chuān de","cụm động từ","mặc đến mức"],"第一个":["第一个","dì yī ge","cụm từ","thứ nhất"],"等":["等","děng","trợ từ","vân vân"],"答案":["答案","dá'àn","danh từ","đáp án"],"简单":["简单","jiǎndān","tính từ","đơn giản"],"算":["算","suàn","động từ","được tính là"],"糖":["糖","táng","danh từ","kẹo, đường"],"累":["累","lèi","tính từ","mệt"],"经历":["经历","jīnglì","danh từ","trải nghiệm"],"经济":["经济","jīngjì","danh từ","kinh tế"],"结束":["结束","jiéshù","động từ","kết thúc"],"给":["给","gěi","giới từ","cho"],"缺钱":["缺钱","quēqián","cụm động từ","thiếu tiền"],"美":["美","měi","tính từ","vui sướng, đẹp"],"羡慕":["羡慕","xiànmù","động từ","ngưỡng mộ, ghen tị"],"翻译":["翻译","fānyì","danh từ","phiên dịch viên"],"而":["而","ér","liên từ","mà, còn"],"职业":["职业","zhíyè","danh từ","nghề nghiệp"],"能":["能","néng","động từ năng nguyện","có thể"],"脸色":["脸色","liǎnsè","danh từ","sắc mặt"],"自己":["自己","zìjǐ","đại từ","bản thân, tự mình"],"舒服":["舒服","shūfu","tính từ","thoải mái"],"要":["要","yào","động từ năng nguyện","muốn, cần, sẽ"],"觉得":["觉得","juéde","động từ","cảm thấy, cho rằng"],"认为":["认为","rènwéi","động từ","cho rằng"],"让":["让","ràng","động từ","để, cho, khiến"],"记得":["记得","jìde","động từ","nhớ"],"说":["说","shuō","động từ","nói"],"谢谢":["谢谢","xièxie","động từ","cảm ơn"],"贵":["贵","guì","tính từ","đắt"],"赚钱":["赚钱","zhuànqián","động từ","kiếm tiền"],"越":["越","yuè","phó từ","càng"],"跟":["跟","gēn","giới từ/động từ","với, theo"],"身体":["身体","shēntǐ","danh từ","cơ thể"],"躺":["躺","tǎng","động từ","nằm"],"辛苦":["辛苦","xīnkǔ","tính từ","vất vả"],"过":["过","guo","trợ từ động thái","đã từng, biểu thị trải nghiệm"],"还":["还","hái","phó từ","còn, vẫn"],"这":["这","zhè","đại từ chỉ định","này, đây"],"这么":["这么","zhème","đại từ/phó từ","như vậy, đến thế"],"这儿":["这儿","zhèr","đại từ","ở đây"],"选择":["选择","xuǎnzé","động từ","lựa chọn"],"逛街":["逛街","guàngjiē","động từ","đi dạo phố"],"那":["那","nà","đại từ / liên từ","vậy, thế thì"],"那么":["那么","nàme","đại từ/phó từ","như thế"],"都":["都","dōu","phó từ","đều, tất cả"],"重要":["重要","zhòngyào","tính từ","quan trọng"],"钱":["钱","qián","danh từ","tiền"],"长不大":["长不大","zhǎngbudà","cụm động từ","không lớn lên được"],"长大":["长大","zhǎngdà","động từ","lớn lên"],"除了":["除了","chúle","giới từ","ngoài"],"陪":["陪","péi","động từ","đi cùng"],"难":["难","nán","tính từ","khó"],"需要":["需要","xūyào","động từ","cần"],"面前":["面前","miànqián","danh từ","trước mặt"],"音乐":["音乐","yīnyuè","danh từ","âm nhạc"],"马上":["马上","mǎshàng","phó từ","ngay, sắp"],"高":["高","gāo","tính từ","cao"],"高低":["高低","gāodī","danh từ","mức độ cao thấp"],"高老师":["高老师","Gāo lǎoshī","danh từ","cô/thầy Cao"]}));
+for(const L of lessons)for(const v of L.vocab)readingDict.set(v[0],v.slice(0,4));
+function readingMarkup(t,L,i,rowIndex){
+ const tokens=readingSegments[i].split('\n')[rowIndex].split(' ');const fresh=new Set(L.vocab.map(v=>v[0]));
+ const reconstructed=tokens.map(key=>key.split('~')[0]).join('');
+ if(reconstructed!==t)return esc(t);
+ return tokens.map(key=>{
+   const entry=readingDict.get(key),word=key.split('~')[0];if(!entry)return esc(word);
+   const lexeme=fresh.has(word)||L.vocab.some(v=>word.includes(v[0])&&word!==v[0])||(fresh.has('勺（子）')&&['勺','勺子'].includes(word));
+   return '<button type="button" class="reading-word'+(lexeme?' reading-new':'')+'" data-reading="'+esc(key)+'" aria-label="Tra từ '+esc(word)+'" aria-expanded="false">'+esc(word)+'</button>';
+ }).join('');
+}
+function passage(L,i){const words=L.vocab.map(v=>v[0]);const body=L.text.split('\n').map((line,rowIndex)=>{let pos=line.indexOf('：');return pos>=0?'<div class="dialogue"><span class="speaker">'+esc(line.slice(0,pos))+'：</span><span>'+readingMarkup(line.slice(pos+1),L,i,rowIndex)+'</span></div>':'<p>'+readingMarkup(line,L,i,rowIndex)+'</p>'}).join('');return '<div class="locked" id="lock'+i+'"><span>听力全对后解锁课文。</span><button data-unlock="'+i+'">显示课文</button></div><div id="passage'+i+'" hidden><div class="actions"><button data-toggle-text="'+i+'">隐藏课文</button></div><div id="body'+i+'" class="text-body">'+body+'</div><h4>阅读理解</h4>'+L.read.map((r,j)=>inputQ(r[0],r[1],j)).join('')+'</div>'}
+function grammar(L){const g=L.grammar;return '<h4>'+esc(g.name)+'</h4><p>'+esc(g.meaning)+'</p><div class="formula-board">'+g.formula.map(f=>'<div class="formula">'+esc(f)+'</div>').join('')+'</div>'+g.examples.map(e=>'<p class="example">'+highlight(e,[g.name==='在……看来'?'在':g.name])+ ' '+speakBtn(e)+'</p>').join('')}
+function compare(){return '<p>不过 và 但是 đều biểu thị chuyển ý; 不过 còn có thể là phó từ mang nghĩa “chỉ”, khi đó không thay bằng 但是.</p><div class="table-wrap"><table class="compare"><thead><tr><th>对比</th><th>不过</th><th>但是</th></tr></thead><tbody>'+comparison.rows.map(r=>'<tr>'+r.map(c=>'<td>'+esc(c)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'+comparison.examples.map(e=>'<p class="example">'+highlight(e,['不过','但是'])+' '+speakBtn(e)+'</p>').join('')+'<h4>练一练</h4><div class="check-group">'+comparison.practice.map((p,i)=>selectQ(...p,i)).join('')+controls()+'</div>'}
+function lesson(L,i){return pageTitle('课文'+cn[i],L.title+' · '+sceneVI[i])+section('第一步 · 生词',vocabGrid(L,i))+section('第二步 · 听力理解',listening(L,i))+section('课文',passage(L,i))+section('语法',grammar(L))+section('练一练 · 语法练习',L.grammar.practice.map((p,j)=>grammarQ(...p,j)).join(''))+(i===0?section('词语辨析 · 不过／但是',compare()):'')}
+function reviewDrag(g,i,offset=0){return '<div class="check-group review-drag" data-drag-group="review'+i+'">'+dragBank(g.words)+g.qs.map((p,j)=>dragQ(p[0],p[1],j+offset)).join('')+controls()+'</div>'}
+const reviewPractice=[["我想陪你去逛街，________。（不过）","不过我今天有点儿忙"],["这部电影________。（确实）","确实很好看"],["________，健康比金钱重要。（在……看来）","在我看来"],["________，我们没能去旅游。（由于）","由于天气不好"],["我喜欢很多水果，________。（比如）","比如苹果和香蕉"]];
+const reviewOral=[["家庭","你的家人给你带来了什么幸福？","母亲、永远、方向"],["幸福","你羡慕什么样的生活？","优秀、确实、兴奋"],["职业","说说你的理想职业。","职业、关键、将来、发展"],["金钱","你觉得钱和幸福有什么关系？","经济、条件、富、穷"],["幸福的标准","说说你对幸福的理解。","比如、答案"]];
+function reviewMCQ(){return '<div class="review-quiz">'+reviewQuiz.map((q,i)=>'<div class="question" data-correct="'+q.ans+'"><div class="qtext">'+(i+1)+'. '+esc(q.q)+'</div><div class="options">'+q.options.map((v,j)=>'<label class="option"><input type="radio" name="reviewq'+i+'" value="'+j+'">'+String.fromCharCode(65+j)+'. '+esc(v)+'</label>').join('')+'</div></div>').join('')+'<div class="actions"><button class="primary" data-review-check>检查</button><button data-review-reset>重来</button></div><p class="feedback" aria-live="polite"></p></div>'}
+function review(){return pageTitle('综合练习')+section('选词填空',reviewGroups.map((g,i)=>reviewDrag(g,i,i*5)).join(''))+section('语法综合练习',reviewDrag({"words":["不过","确实","在我看来","由于","比如"],"qs":[["我很想去，____今天没有空儿。","不过"],["这个方法____很有效。","确实"],["____，兴趣比收入更重要。","在我看来"],["____天气不好，比赛取消了。","由于"],["我喜欢很多运动，____游泳和跑步。","比如"]]},3))+section('课文理解',reviewMCQ())}
+function speaking(){return section('口语表达','<div class="review-oral-grid">'+reviewOral.map((g,i)=>'<article class="review-oral-card"><h4>'+cn[i]+' · '+esc(g[0])+'</h4><p>'+esc(g[1])+' '+cnSpeak(g[1])+'</p><div class="oral-vocab">'+esc(g[2])+'</div><textarea rows="2" aria-label="'+esc(g[0])+'" placeholder="准备发言"></textarea></article>').join('')+'</div>')}
+function checkReviewQuiz(reset=false){const box=$('.review-quiz');let score=0;box.querySelectorAll('.question').forEach(q=>{const r=q.querySelector('input:checked');q.querySelectorAll('.option').forEach(o=>o.classList.remove('good','bad'));if(reset){q.querySelectorAll('input').forEach(x=>x.checked=false)}else if(r){const ok=r.value===q.dataset.correct;score+=Number(ok);r.closest('label').classList.add(ok?'good':'bad')}});box.querySelector('.feedback').textContent=reset?'':'答对 '+score+'/'+reviewQuiz.length+(score===reviewQuiz.length?'。太棒了！':'。请再试一次。')}
+
+const pages=[warm(),...lessons.map(lesson),review()+speaking()];
+$('#main').innerHTML=pages.map((p,i)=>'<div id="page'+i+'" class="page" '+(i?'hidden':'')+'>'+p+'</div>').join('');
+$('#nav').innerHTML=names.map((name,i)=>'<button data-page="'+i+'" '+(i===0?'class="active" aria-current="page"':'')+'>'+name+'</button>').join('');
+let current=0,returnFocus=null,dragSelection=null;
+function show(i){closeReading();clearDragSelection();if(!Number.isInteger(i)||i<0||i>=pages.length)return;$$('audio').forEach(a=>a.pause());window.speechSynthesis?.cancel();$$('.page').forEach((p,j)=>p.hidden=j!==i);$$('#nav button').forEach((b,j)=>{b.classList.toggle('active',j===i);if(j===i)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});current=i;window.scrollTo({top:0,behavior:'instant'});}
+function speech(s){if(!window.speechSynthesis)return;$$('audio').forEach(a=>a.pause());speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(s);u.lang='zh-CN';u.rate=.86;const zh=speechSynthesis.getVoices().find(v=>v.lang.toLowerCase().startsWith('zh-cn'));if(zh)u.voice=zh;speechSynthesis.speak(u)}
+function unlock(i){$('#lock'+i).hidden=true;$('#passage'+i).hidden=false}
+function listenCheck(i){const box=$('.listening[data-lesson="'+i+'"]');let right=0,filled=0;box.querySelectorAll('.question').forEach(q=>{const r=q.querySelector('input:checked');q.querySelectorAll('.option').forEach(l=>l.classList.remove('good','bad'));if(r){filled++;let ok=r.value===q.dataset.correct;right+=Number(ok);r.closest('label').classList.add(ok?'good':'bad')}});box.querySelector('.feedback').textContent=right===2?'全部正确！课文已打开。':'正确 '+right+'/2。'+(filled<2?'请完成两题。':'请再听一遍。');if(right===2)unlock(i)}
+function listenReset(i){const box=$('.listening[data-lesson="'+i+'"]');box.querySelectorAll('input').forEach(r=>r.checked=false);box.querySelectorAll('.option').forEach(l=>l.classList.remove('good','bad'));box.querySelector('.feedback').textContent='';$('#lock'+i).hidden=false;$('#passage'+i).hidden=true}
+function checkGroup(group){const controls=[...group.querySelectorAll('select[data-answer], [data-drop-answer]')];let right=0;for(const item of controls){const isDrop=item.hasAttribute('data-drop-answer'),value=isDrop?item.dataset.value:item.value,answer=isDrop?item.dataset.dropAnswer:item.dataset.answer;const ok=value===answer;right+=Number(ok);item.classList.toggle('good',ok);item.classList.toggle('bad',!ok)}group.querySelector('.feedback').textContent='正确 '+right+'/'+controls.length+(right===controls.length?' · 全部正确！':' · 再试一试。')}
+function resetGroup(group){group.querySelectorAll('select').forEach(s=>{s.selectedIndex=0;s.classList.remove('good','bad')});group.querySelectorAll('[data-drop-answer]').forEach(s=>setSlot(s,''));if(dragSelection?.group===group)clearDragSelection();if(group.hasAttribute('data-drag-group'))syncDragGroup(group);group.querySelector('.feedback').textContent='';updateWarmCount()}
+function modal(body,trigger){returnFocus=trigger;$('#modalContent').innerHTML=body;$('#modal').showModal();$('#modal').scrollTop=0;document.body.style.overflow='hidden';$('#modal .close').focus()}
+function openV(i,j,trigger){const [han,py,pos,vi,q,e1,e2]=lessons[i].vocab[j];const marked=s=>highlight(s,han==='勺（子）'?['勺子','勺']:[han]);const zhPos=pos.split(' / ').map(p=>({'cụm động từ':'动词短语','tính từ':'形容词','danh từ':'名词','động từ':'动词','phó từ':'副词','lượng từ':'量词','giới từ':'介词','liên từ':'连词','thành ngữ':'成语','trợ từ':'助词'}[p]||p)).join(' / ');modal('<div class="dialog-top"><div><h2 id="modalTitle" class="big-han">'+esc(han)+'</h2><div class="big-py">'+esc(py)+'</div><p>'+esc(zhPos)+' '+cnSpeak(han)+'</p></div><button class="close" data-close>关闭 ×</button></div><details><summary>显示词义</summary><div class="reference">'+esc(vi)+'</div></details>'+(han==='无法'?'<div class="related-vocab"><b>无</b> &nbsp; wú · 动词 <button class="listen" data-say="无">听</button><details><summary>显示词义</summary><div class="reference">không có, không</div></details></div>':'')+'<div class="modal-section"><h3>问</h3><p class="modal-example">'+marked(q)+' '+cnSpeak(q)+'</p></div><div class="modal-section"><h3>例句</h3>'+[e1,e2].map((e,k)=>'<p class="modal-example">'+(k+1)+'. '+marked(e)+' '+cnSpeak(e)+'</p>').join('')+'</div><div class="modal-section"><h3>书写练习</h3><div id="strokeLab" class="stroke-lab" data-word="'+esc(han)+'"><button data-strokes>▶ 示范笔顺</button><p class="muted" hidden></p></div><div id="freeWrite"><div class="write-row">'+[...han].filter(c=>/\p{Script=Han}/u.test(c)).map(c=>'<div class="write-cell"><span>'+esc(c)+'</span><canvas width="224" height="224" aria-label="练写 '+esc(c)+'"></canvas></div>').join('')+'</div><button data-clear-canvas>清空</button></div></div>',trigger);$('#modal').querySelectorAll('canvas').forEach(c=>{const x=c.getContext('2d');let down=false;const p=e=>{const r=c.getBoundingClientRect();return [(e.clientX-r.left)*224/r.width,(e.clientY-r.top)*224/r.height]};c.addEventListener('pointerdown',e=>{down=true;c.setPointerCapture(e.pointerId);x.beginPath();x.moveTo(...p(e));x.lineTo(...p(e));x.strokeStyle='#315748';x.lineWidth=5;x.lineCap='round';x.stroke()});c.addEventListener('pointermove',e=>{if(down){x.lineTo(...p(e));x.stroke()}});['pointerup','pointercancel','lostpointercapture'].forEach(t=>c.addEventListener(t,()=>down=false))});if(window.HanziWriter)loadStrokes($('#strokeLab [data-strokes]'));}
+function openImage(i,trigger){modal('<div class="dialog-top"><h2 id="modalTitle">'+(i<=6?'图片 '+String.fromCharCode(64+i):'热身二')+'</h2><button class="close" data-close>关闭 ×</button></div><img class="modal-image" src="'+ASSET_IMG[i]+'" alt="热身图片 '+i+'">',trigger)}
+function updateWarmCount(){const n=$('#warmCount');if(n)n.textContent='Đã ghép: '+$$('#warmGroup [data-drop-answer]').filter(s=>s.dataset.value).length+'/6'}
+function setSlot(slot,word){slot.dataset.value=word;slot.textContent=word;slot.draggable=!!word;slot.classList.toggle('filled',!!word);slot.classList.remove('good','bad');}
+function clearDragSelection(){if(dragSelection){dragSelection.group.querySelectorAll('[data-drag-word]').forEach(t=>{t.classList.remove('picked');t.setAttribute('aria-pressed','false')})}dragSelection=null}
+function syncDragGroup(group){const used=new Set([...group.querySelectorAll('[data-drop-answer]')].map(slot=>slot.dataset.value).filter(Boolean));group.querySelectorAll('[data-drag-word]').forEach(t=>{const taken=used.has(t.dataset.dragWord);t.disabled=taken;t.draggable=!taken;t.classList.toggle('used',taken);if(taken){t.classList.remove('picked');t.setAttribute('aria-pressed','false')}});updateWarmCount()}
+function chooseDragToken(token){if(token.disabled)return;const group=token.closest('[data-drag-group]'),word=token.dataset.dragWord;const was=dragSelection?.group===group&&dragSelection.word===word;clearDragSelection();if(!was){dragSelection={group,word};token.classList.add('picked');token.setAttribute('aria-pressed','true')}}
+function putDragWord(slot,word,group){if(!slot||slot.closest('[data-drag-group]')!==group||![...group.querySelectorAll('[data-drag-word]')].some(t=>t.dataset.dragWord===word))return false;for(const other of group.querySelectorAll('[data-drop-answer]'))if(other!==slot&&other.dataset.value===word)setSlot(other,'');setSlot(slot,word);clearDragSelection();syncDragGroup(group);const fb=group.querySelector('.feedback');if(fb)fb.textContent='';return true}
+function clickDragSlot(slot){const group=slot.closest('[data-drag-group]');if(dragSelection?.group===group)putDragWord(slot,dragSelection.word,group);else if(slot.dataset.value){setSlot(slot,'');syncDragGroup(group);const fb=group.querySelector('.feedback');if(fb)fb.textContent=''}}
+function getDropTarget(element){return element.closest('[data-drop-answer]')||element.closest('.warm-item')?.querySelector('[data-drop-answer]')||null}
+let activeDrag=null;
+document.addEventListener('dragstart',e=>{const el=e.target.closest('[data-drag-word],[data-drop-answer]');if(!el||el.disabled)return;const group=el.closest('[data-drag-group]');const word=el.dataset.dragWord||el.dataset.value;if(!group||!word)return;activeDrag={group,word};e.dataTransfer.effectAllowed='move';e.dataTransfer.setData('text/plain',word)});
+document.addEventListener('dragover',e=>{const slot=getDropTarget(e.target);if(activeDrag&&slot?.closest('[data-drag-group]')===activeDrag.group){e.preventDefault();e.dataTransfer.dropEffect='move';slot.classList.add('drag-over')}});
+document.addEventListener('dragleave',e=>{const slot=getDropTarget(e.target);if(slot&&!slot.contains(e.relatedTarget))slot.classList.remove('drag-over')});
+document.addEventListener('drop',e=>{const slot=getDropTarget(e.target);if(activeDrag&&slot?.closest('[data-drag-group]')===activeDrag.group){e.preventDefault();putDragWord(slot,activeDrag.word,activeDrag.group)}$$('.drag-over').forEach(el=>el.classList.remove('drag-over'));activeDrag=null});
+document.addEventListener('dragend',()=>{activeDrag=null;$$('.drag-over').forEach(el=>el.classList.remove('drag-over'))});
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');
+ if(b){const d=b.dataset;
+ if('page'in d)show(+d.page);
+ else if('say'in d)speech(d.say);
+ else if('reading'in d)openReading(b,d.reading);
+ else if('vocab'in d)openV(...d.vocab.split(':').map(Number),b);
+ else if('zoom'in d){const slot=getDropTarget(b);if(slot&&dragSelection?.group===slot.closest('[data-drag-group]'))putDragWord(slot,dragSelection.word,dragSelection.group);else openImage(+d.zoom,b)}
+ else if('dragWord'in d)chooseDragToken(b);
+ else if('dropAnswer'in d)clickDragSlot(b);
+ else if('listenCheck'in d)listenCheck(+d.listenCheck);
+ else if('listenReset'in d)listenReset(+d.listenReset);
+ else if('unlock'in d)unlock(+d.unlock);
+ else if('toggleText'in d){let t=$('#body'+d.toggleText);t.hidden=!t.hidden;b.textContent=t.hidden?'显示课文':'隐藏课文'}
+ else if('reviewCheck'in d)checkReviewQuiz();
+ else if('reviewReset'in d)checkReviewQuiz(true);
+ else if('check'in d)checkGroup(b.closest('.check-group'));
+ else if('reset'in d)resetGroup(b.closest('.check-group'));
+ else if('close'in d)$('#modal').close();
+ else if('strokes'in d)loadStrokes(b);
+ else if('clearCanvas'in d)$$('#modal canvas').forEach(c=>c.getContext('2d').clearRect(0,0,c.width,c.height));
+ }
+});
+$('#modal').addEventListener('close',()=>{document.body.style.overflow='';window.speechSynthesis?.cancel();returnFocus?.focus()});
+$('#modal').addEventListener('click',e=>{if(e.target===$('#modal')){const r=$('#modal').getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)$('#modal').close()}});
+document.addEventListener('play',e=>{if(e.target.tagName==='AUDIO'){window.speechSynthesis?.cancel();$$('audio').forEach(a=>{if(a!==e.target)a.pause()})}},true);
+document.addEventListener('change',e=>{if(e.target.matches('select')){e.target.classList.remove('good','bad');updateWarmCount()}if(e.target.matches('input[type=radio]'))e.target.closest('.question').querySelectorAll('.option').forEach(o=>o.classList.remove('good','bad'))});
+let readingAnchor=null,readingWord='';
+function closeReading(){const pop=$('#readingPopup');if(readingAnchor)readingAnchor.setAttribute('aria-expanded','false');readingAnchor=null;if(pop)pop.hidden=true}
+function openReading(anchor,key){if(readingAnchor===anchor){closeReading();return}closeReading();const entry=readingDict.get(key);if(!entry)return;const [han,py,pos,vi]=entry;readingAnchor=anchor;readingWord=han;anchor.setAttribute('aria-expanded','true');$('#popHan').textContent=han;$('#popPy').textContent=py;$('#popPos').textContent=pos;$('#popVi').textContent=vi;const pop=$('#readingPopup');pop.hidden=false;const r=anchor.getBoundingClientRect();pop.style.left=Math.max(12,Math.min(innerWidth-pop.offsetWidth-12,r.left))+'px';pop.style.top=Math.max(12,Math.min(innerHeight-pop.offsetHeight-12,r.bottom+8))+'px'}
+$('#popClose').addEventListener('click',closeReading);$('#popSpeak').addEventListener('click',()=>speech(readingWord));
+document.addEventListener('click',e=>{if(!e.target.closest('[data-reading]')&&!e.target.closest('#readingPopup'))closeReading()});
+window.addEventListener('scroll',closeReading,{passive:true});window.addEventListener('resize',closeReading);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeReading()});
+function loadStrokes(trigger){
+ const lab=trigger.closest('.stroke-lab');const free=$('#freeWrite');if(!window.HanziWriter){const msg=lab.querySelector('.muted');msg.hidden=false;msg.textContent='笔顺数据暂不可用，可在下方自由书写。';return}
+ lab.innerHTML='';const chars=[...lab.dataset.word].filter(ch=>/\p{Script=Han}/u.test(ch));let loaded=0,failed=false;chars.forEach((ch,i)=>{
+ const item=document.createElement('div');item.className='stroke-item';item.innerHTML='<div class="stroke-pair"><div><b>示范</b><div class="stroke-box" id="model-'+i+'"></div></div><div><b>练习</b><div class="stroke-box" id="quiz-'+i+'"></div></div></div><p class="stroke-status" aria-live="polite"></p><button class="replay">▶ 重播</button> <button class="retry">↻ 重写</button>';lab.appendChild(item);
+ const status=item.querySelector('.stroke-status');const fail=()=>{failed=true;status.textContent='无法加载“'+ch+'”的笔顺，可以自由书写。';if(free)free.hidden=false};
+ try{const config={width:180,height:180,padding:12,strokeColor:'#244e42',outlineColor:'#d7c9b0',onLoadCharDataError:fail};const model=HanziWriter.create('model-'+i,ch,{...config,onLoadCharDataSuccess:()=>{loaded++;if(loaded===chars.length&&!failed&&free)free.hidden=true}});const quiz=HanziWriter.create('quiz-'+i,ch,{...config,showCharacter:false,showOutline:true,highlightColor:'#2e9564',showHintAfterMisses:3});const begin=()=>quiz.quiz({onMistake:()=>status.textContent='笔画或笔顺不正确，请再试。',onCorrectStroke:()=>status.textContent='正确！',onComplete:()=>status.textContent='完成！'});model.animateCharacter();begin();item.querySelector('.replay').onclick=()=>model.animateCharacter();item.querySelector('.retry').onclick=()=>{quiz.cancelQuiz();begin()}}catch(e){fail()}
+ });
+}
+function sidebarPosition(){const h=document.querySelector('.lesson-banner');document.documentElement.style.setProperty('--sidebar-top',Math.max(16,Math.round(h.getBoundingClientRect().bottom+16))+'px')}
+window.addEventListener('scroll',sidebarPosition,{passive:true});window.addEventListener('resize',sidebarPosition);sidebarPosition();
+
+</script></body>
+</html>
